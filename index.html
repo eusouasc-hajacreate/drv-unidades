@@ -1,541 +1,1620 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Curso de Reparação de Unidades Injetoras — Alemão Diesel</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Curso de Reparação de Unidades Injetoras — Alemão Diesel</title>
 
-<!-- SEO -->
-<meta name="description" content="Curso completo de desmontagem, reparação e validação de unidades injetoras — Linha Rodoviária (Volvo, Mercedes, Scania, Iveco) e Linha Caterpillar. Acesso vitalício, certificado e garantia de 7 dias.">
-<meta name="keywords" content="curso unidade injetora, reparação unidade injetora, Volvo EUI D13, Volvo EUI D12D, Mercedes UP, Scania UI, Iveco UI, Caterpillar C7 C9, Caterpillar C15 C18, Caterpillar 3126-B, Alemão Diesel">
-<meta name="robots" content="index, follow">
-<meta name="author" content="Alemão Diesel">
-<link rel="canonical" href="https://alemaodiesel.com.br/drv-unidades/">
+  <!-- SEO -->
+  <meta name="description" content="Curso completo de desmontagem, reparação e validação de unidades injetoras — Linha Rodoviária (Volvo, Mercedes, Scania, Iveco) e Linha Caterpillar. Acesso vitalício, certificado e garantia de 7 dias.">
+  <meta name="robots" content="index, follow">
+  <meta name="author" content="Alemão Diesel">
+  <link rel="canonical" href="https://alemaodiesel.com.br/drv-unidades/">
 
-<!-- Open Graph -->
-<meta property="og:type" content="website">
-<meta property="og:site_name" content="Alemão Diesel">
-<meta property="og:locale" content="pt_BR">
-<meta property="og:url" content="https://alemaodiesel.com.br/drv-unidades/">
-<meta property="og:title" content="Curso de Reparação de Unidades Injetoras — Alemão Diesel">
-<meta property="og:description" content="Desmontagem, reparação e validação das principais unidades injetoras rodoviárias e Caterpillar. Acesso vitalício e garantia de 7 dias.">
+  <!-- Open Graph -->
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Alemão Diesel">
+  <meta property="og:locale" content="pt_BR">
+  <meta property="og:url" content="https://alemaodiesel.com.br/drv-unidades/">
+  <meta property="og:title" content="Curso de Reparação de Unidades Injetoras — Alemão Diesel">
+  <meta property="og:description" content="Desmontagem, reparação e validação das principais unidades injetoras rodoviárias e Caterpillar. Acesso vitalício e garantia de 7 dias.">
 
-<!-- Google Tag Manager (mesmo container dos outros sites da Alemão Diesel) -->
-<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
-new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
-j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
-'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
-})(window,document,'script','dataLayer','GTM-M3MS4VK');</script>
-<!-- End Google Tag Manager -->
+  <!-- Google Tag Manager (mesmo container dos outros sites da Alemão Diesel) -->
+  <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+  new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+  j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+  'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+  })(window,document,'script','dataLayer','GTM-M3MS4VK');</script>
+  <!-- End Google Tag Manager -->
 
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
-<style>
-  :root {
-    --preto-base: #0B0C0E;
-    --grafite: #121417;
-    --grafite-2: #16181c;
-    --borda-sutil: #24262A;
-    --prata: #A8BAC2;
-    --cinza-aco: #5A6167;
-    --cta-fill: #E2E6E8;
-    --branco-titulo: #F2F3F4;
-    --cinza-medio: #7A8287;
-    --cinza-legenda: #707576;
-    --verde-wpp: #18A84E;
-  }
-
-  * { margin: 0; padding: 0; box-sizing: border-box; }
-  html { scroll-behavior: smooth; }
-  body {
-    background: var(--preto-base);
-    color: var(--branco-titulo);
-    font-family: 'Inter', sans-serif;
-    line-height: 1.6;
-    -webkit-font-smoothing: antialiased;
-  }
-  h1, h2, h3, .display {
-    font-family: 'Anton', sans-serif;
-    font-weight: 400;
-    letter-spacing: 0.01em;
-    line-height: 1.05;
-    text-transform: uppercase;
-  }
-  .container { max-width: 1080px; margin: 0 auto; padding: 0 24px; }
-  .narrow { max-width: 680px; margin: 0 auto; }
-  a { color: inherit; text-decoration: none; }
-
-  .btn {
-    display: inline-flex;
-    align-items: center;
-    gap: 10px;
-    padding: 4px 4px 4px 28px;
-    background: var(--grafite);
-    border: 1px solid var(--borda-sutil);
-    border-radius: 999px;
-    font-family: 'Inter', sans-serif;
-    font-weight: 600;
-    font-size: 16px;
-    color: var(--branco-titulo);
-    cursor: pointer;
-    transition: border-color 0.2s ease;
-  }
-  .btn:hover { border-color: var(--prata); }
-  .btn .circle {
-    width: 44px; height: 44px; border-radius: 50%;
-    background: var(--cta-fill);
-    display: flex; align-items: center; justify-content: center;
-    flex-shrink: 0;
-  }
-  .btn .circle svg { width: 18px; height: 18px; }
-  .btn-lg { padding: 6px 6px 6px 34px; font-size: 18px; }
-  .btn-lg .circle { width: 52px; height: 52px; }
-  .btn-whatsapp { background: var(--verde-wpp); border-color: var(--verde-wpp); }
-  .btn-whatsapp .circle { background: var(--preto-base); }
-  .btn-whatsapp .circle svg path, .btn-whatsapp .circle svg circle { stroke: var(--verde-wpp); }
-
-  header { padding: 28px 0; border-bottom: 1px solid var(--borda-sutil); }
-  header .container { display: flex; align-items: center; justify-content: space-between; }
-  .brand { display: flex; align-items: center; gap: 10px; font-size: 15px; color: var(--cinza-medio); letter-spacing: 0.03em; }
-  .brand strong { color: var(--branco-titulo); font-weight: 600; }
-  .brand img.logo-mark { height: 32px; width: auto; }
-
-  .hero {
-    padding: 80px 0 64px;
-    text-align: center;
-    background: radial-gradient(ellipse 70% 50% at 50% 0%, rgba(168,186,194,0.06), transparent 60%), var(--preto-base);
-  }
-  .hero .kicker {
-    display: inline-block;
-    color: var(--preto-base);
-    background: var(--prata);
-    font-weight: 700;
-    font-size: 13px;
-    letter-spacing: 0.04em;
-    padding: 8px 18px;
-    border-radius: 999px;
-    margin-bottom: 24px;
-  }
-  .hero h1 { font-size: clamp(32px, 5.4vw, 58px); color: var(--branco-titulo); margin-bottom: 22px; }
-  .hero h1 .accent { color: var(--prata); }
-  .hero p.sub { font-size: 19px; color: var(--cinza-medio); max-width: 680px; margin: 0 auto 36px; }
-
-  .hero-beneficios { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; max-width: 760px; margin: 0 auto 40px; }
-  .hero-beneficio { display: flex; align-items: center; gap: 10px; justify-content: center; font-size: 15px; font-weight: 500; color: var(--branco-titulo); }
-  .hero-beneficio .dot { width: 8px; height: 8px; border-radius: 50%; background: var(--verde-wpp); flex-shrink: 0; }
-
-  .hero-trust { margin-top: 36px; display: flex; justify-content: center; gap: 28px; flex-wrap: wrap; color: var(--cinza-legenda); font-size: 13px; }
-
-  section { padding: 76px 0; }
-  .section-border-top { border-top: 1px solid var(--borda-sutil); }
-  h2.section-title { font-size: clamp(28px, 4vw, 42px); margin-bottom: 20px; text-align: center; }
-  p.lead { font-size: 18px; color: var(--cinza-medio); margin-bottom: 16px; text-align: center; }
-
-  .beneficios-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 20px; margin-top: 48px; }
-  .card-beneficio { background: var(--grafite); border: 1px solid var(--borda-sutil); border-radius: 14px; padding: 28px 24px; }
-  .card-beneficio h3 { font-size: 19px; color: var(--branco-titulo); margin-bottom: 10px; text-transform: none; font-family: 'Inter', sans-serif; font-weight: 700; }
-  .card-beneficio p { font-size: 14px; color: var(--cinza-legenda); }
-
-  .grade-header { text-align: center; margin-bottom: 48px; }
-  .tag-linha { display: inline-block; font-size: 12px; font-weight: 700; letter-spacing: 0.04em; color: var(--preto-base); background: var(--prata); padding: 6px 14px; border-radius: 999px; margin-bottom: 16px; }
-
-  .grid-unidades { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 18px; }
-  .card-unidade { background: var(--grafite); border: 1px solid var(--borda-sutil); border-radius: 14px; overflow: hidden; }
-  .card-unidade .foto { width: 100%; height: 180px; display: flex; align-items: center; justify-content: center; background: var(--grafite-2); border-bottom: 1px solid var(--borda-sutil); }
-  .card-unidade .foto img { max-height: 85%; max-width: 85%; object-fit: contain; filter: drop-shadow(0 8px 16px rgba(0,0,0,0.5)); }
-  .card-unidade .corpo { padding: 20px 22px; }
-  .card-unidade .marca { font-size: 12px; color: var(--prata); font-weight: 600; margin-bottom: 6px; }
-  .card-unidade h4 { font-size: 18px; color: var(--branco-titulo); margin-bottom: 8px; text-transform: none; font-family: 'Inter', sans-serif; font-weight: 700; }
-  .card-unidade p { font-size: 13px; color: var(--cinza-legenda); }
-
-  .resumo-linha { text-align: center; background: var(--grafite); border: 1px solid var(--borda-sutil); border-radius: 16px; padding: 36px; margin-top: 36px; }
-  .resumo-linha h3 { font-size: 22px; color: var(--branco-titulo); margin-bottom: 10px; text-transform: none; font-family: 'Inter', sans-serif; font-weight: 700; }
-  .resumo-linha p { font-size: 14px; color: var(--cinza-medio); margin-bottom: 20px; }
-  .resumo-stats { display: flex; justify-content: center; gap: 36px; flex-wrap: wrap; }
-  .resumo-stats .stat { text-align: center; }
-  .resumo-stats .stat .num { font-family: 'Anton', sans-serif; font-size: 26px; color: var(--prata); }
-  .resumo-stats .stat .label { font-size: 12px; color: var(--cinza-legenda); }
-
-  .social-grid { display: flex; flex-direction: column; gap: 18px; margin-top: 44px; }
-  .card-social { background: var(--grafite); border: 1px solid var(--borda-sutil); border-radius: 16px; padding: 32px; }
-  .card-social h3 { font-size: 21px; color: var(--branco-titulo); margin-bottom: 10px; text-transform: none; font-family: 'Inter', sans-serif; font-weight: 700; }
-  .card-social p { font-size: 15px; color: var(--cinza-medio); }
-
-  .precos-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 20px; margin-top: 48px; align-items: stretch; }
-  .card-preco { background: var(--grafite); border: 1px solid var(--borda-sutil); border-radius: 18px; padding: 32px 28px; display: flex; flex-direction: column; position: relative; }
-  .card-preco.destaque { border-color: var(--prata); }
-  .badge-popular { position: absolute; top: -14px; left: 50%; transform: translateX(-50%); background: var(--prata); color: var(--preto-base); font-size: 12px; font-weight: 700; padding: 6px 16px; border-radius: 999px; white-space: nowrap; }
-  .card-preco .tag-plano { font-size: 12px; font-weight: 700; color: var(--prata); letter-spacing: 0.03em; margin-bottom: 10px; }
-  .card-preco h3 { font-size: 20px; color: var(--branco-titulo); margin-bottom: 14px; text-transform: none; font-family: 'Inter', sans-serif; font-weight: 700; }
-  .card-preco .preco-antigo { font-size: 15px; color: var(--cinza-legenda); text-decoration: line-through; margin-bottom: 4px; }
-  .card-preco .preco-valor { font-family: 'Anton', sans-serif; font-size: 36px; color: var(--branco-titulo); margin-bottom: 4px; }
-  .card-preco .preco-valor small { font-size: 16px; color: var(--cinza-medio); }
-  .card-preco .preco-parcela { font-size: 13px; color: var(--cinza-legenda); margin-bottom: 18px; }
-  .card-preco .preco-desc { font-size: 13px; color: var(--cinza-legenda); margin-bottom: 20px; }
-  .lista-plano { list-style: none; margin-bottom: 24px; flex-grow: 1; }
-  .lista-plano li { display: flex; align-items: flex-start; gap: 10px; padding: 8px 0; font-size: 14px; color: var(--branco-titulo); }
-  .lista-plano .check { color: var(--verde-wpp); flex-shrink: 0; }
-  .card-preco .btn { width: 100%; justify-content: center; }
-
-  .pagamento-info { text-align: center; margin-top: 48px; color: var(--cinza-legenda); font-size: 14px; }
-  .pagamento-metodos { display: flex; justify-content: center; gap: 28px; flex-wrap: wrap; margin-top: 16px; font-size: 14px; color: var(--prata); }
-
-  .whatsapp-banner { background: var(--grafite); border-top: 1px solid var(--borda-sutil); border-bottom: 1px solid var(--borda-sutil); text-align: center; }
-  .whatsapp-banner h2 { margin-bottom: 14px; }
-  .whatsapp-banner p.lead { margin-bottom: 30px; }
-
-  .garantia-box { text-align: center; }
-  .garantia-box .selo { display: inline-flex; align-items: center; justify-content: center; width: 90px; height: 90px; border-radius: 50%; background: var(--grafite); border: 2px solid var(--verde-wpp); margin-bottom: 24px; font-family: 'Anton', sans-serif; font-size: 28px; color: var(--verde-wpp); }
-  .garantia-passos { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; margin-top: 44px; text-align: left; }
-  .garantia-passos .passo .num { font-family: 'Anton', sans-serif; font-size: 32px; color: var(--cinza-aco); margin-bottom: 6px; }
-  .garantia-passos .passo h4 { font-size: 16px; color: var(--branco-titulo); margin-bottom: 6px; text-transform: none; font-family: 'Inter', sans-serif; font-weight: 700; }
-  .garantia-passos .passo p { font-size: 13px; color: var(--cinza-legenda); }
-
-  .cta-final { text-align: center; }
-  .cta-final h2 { margin-bottom: 16px; }
-  .cta-final p.lead { margin-bottom: 36px; }
-
-  footer { border-top: 1px solid var(--borda-sutil); padding: 40px 0; text-align: center; }
-  footer p { font-size: 13px; color: var(--cinza-legenda); margin-bottom: 6px; }
-
-  @media (max-width: 720px) {
-    .hero-beneficios { grid-template-columns: 1fr; }
-    .garantia-passos { grid-template-columns: 1fr; }
-    .hero { padding: 56px 0 48px; }
-    section { padding: 56px 0; }
-  }
-</style>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
 </head>
 <body>
 <!-- Google Tag Manager (noscript) -->
 <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-M3MS4VK" height="0" width="0" style="display:none;visibility:hidden" aria-hidden="true"></iframe></noscript>
 <!-- End Google Tag Manager (noscript) -->
-
-<header>
-  <div class="container">
-    <div class="brand">
-      <img src="assets/logo-emblema.webp" alt="Alemão Diesel" class="logo-mark">
-      <span>ALEMÃO DIESEL</span>
-    </div>
-    <div class="brand">
-      <strong>Unidades Injetoras</strong>
-    </div>
-  </div>
-</header>
-
-<!-- HERO -->
-<section class="hero">
-  <div class="container">
-    <span class="kicker">Método Alemão Diesel</span>
-    <h1>Reparação de <span class="accent">Unidades Injetoras</span><br>do diagnóstico à validação final</h1>
-    <p class="sub">Domine o processo completo de desmontagem, reparo e validação das principais unidades injetoras rodoviárias e Caterpillar — e transforme um serviço raro em alto valor para a sua oficina.</p>
-
-    <div class="hero-beneficios">
-      <div class="hero-beneficio"><span class="dot"></span> Garantia de 7 dias</div>
-      <div class="hero-beneficio"><span class="dot"></span> Acesso imediato</div>
-      <div class="hero-beneficio"><span class="dot"></span> Certificado incluído</div>
-    </div>
-
-    <a href="#precos" class="btn btn-lg">
-      Quero começar agora
-      <span class="circle">
-        <svg viewBox="0 0 24 24" fill="none" stroke="#0B0C0E" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
-      </span>
-    </a>
-
-    <div class="hero-trust">
-      <div>Compra 100% segura</div>
-      <div>Acesso vitalício</div>
-      <div>Suporte via WhatsApp</div>
-    </div>
-  </div>
-</section>
-
-<!-- BENEFÍCIOS -->
-<section class="section-border-top">
-  <div class="container">
-    <h2 class="section-title">Este curso é para você que deseja</h2>
-    <p class="lead narrow">Transforme sua oficina num ponto de referência em reparação de unidades injetoras.</p>
-    <div class="beneficios-grid">
-      <div class="card-beneficio">
-        <h3>Desmontar com precisão</h3>
-        <p>Passo a passo para desmontar cada componente de forma segura, evitando danos e preservando as peças.</p>
-      </div>
-      <div class="card-beneficio">
-        <h3>Reparar com excelência</h3>
-        <p>Identifique falhas e execute reparos com máxima performance e durabilidade.</p>
-      </div>
-      <div class="card-beneficio">
-        <h3>Testar e validar</h3>
-        <p>Testes profissionais que validam cada reparo antes da entrega ao cliente.</p>
-      </div>
-      <div class="card-beneficio">
-        <h3>Aumentar seu faturamento</h3>
-        <p>Transforme o conhecimento técnico em um serviço de alto valor agregado.</p>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- LINHA RODOVIÁRIA -->
-<section class="section-border-top" id="rodoviaria">
-  <div class="container">
-    <div class="grade-header">
-      <span class="tag-linha">Linha Rodoviária</span>
-      <h2 class="section-title">Domine as principais unidades</h2>
-      <p class="lead narrow">As unidades injetoras mais utilizadas no mercado rodoviário brasileiro.</p>
-    </div>
-    <div class="grid-unidades">
-      <div class="card-unidade">
-        <div class="foto"><img src="assets/volvo-d13.webp" alt="Volvo EUI D13"></div>
-        <div class="corpo">
-          <div class="marca">VOLVO</div>
-          <h4>Volvo EUI — D13</h4>
-          <p>Unidade injetora mais utilizada em caminhões Volvo modernos. Técnicas específicas de desmontagem e reparo.</p>
+<section id="sfx_DVRC_hero_clean" class="bg-gradient-to-b from-gray-900 to-black py-20 md:py-24 px-4 min-h-screen flex items-center">
+      
+      <div id="sfx_DVRC_container" class="max-w-6xl mx-auto text-center">
+        <div id="sfx_DVRC_badge_exclusive" class="inline-flex items-center px-6 py-3 bg-yellow-400 text-black rounded-full text-sm font-bold mb-8">
+          <i id="sfx_DVRC_badge_icon" class="fas fa-star mr-2"></i>
+          <span id="sfx_DVRC_badge_text">MÉTODO EXCLUSIVO REVELADO</span>
+        </div>
+        <h1 id="sfx_DVRC_title_main" class="text-4xl md:text-5xl lg:text-6xl font-bold text-white mb-8 leading-tight">
+          <span id="sfx_DVRC_title_part1">O Segredo da</span>
+          <span id="sfx_DVRC_title_highlight" class="text-yellow-400">&nbsp;Alemão Diesel&nbsp;</span>
+          <span id="sfx_DVRC_title_part2">Revelado:</span>
+          <span id="sfx_DVRC_title_part3" class="block mt-2">Reparação de Unidades Injetoras</span>
+          <span id="sfx_DVRC_title_part4" class="block mt-2 text-yellow-400">Multiplique Seus Lucros!</span>
+        </h1>
+        <p id="sfx_DVRC_subtitle_text" class="text-xl md:text-2xl text-gray-300 mb-12 max-w-4xl mx-auto leading-relaxed">Domine o processo completo de desmontagem, reparo e validação das principais unidades injetoras e transforme sua carreira a partir de agora!</p>
+        <div id="sfx_DVRC_benefits_section" class="mb-12">
+          <div id="sfx_DVRC_benefits_grid" class="grid grid-cols-1 md:grid-cols-3 gap-6 max-w-4xl mx-auto">
+            <div id="sfx_DVRC_benefit_1" class="flex items-center justify-center space-x-3 text-white">
+              <div id="sfx_DVRC_benefit_icon_1" class="w-12 h-12 bg-green-600 rounded-full flex items-center justify-center">
+                <i id="sfx_DVRC_icon_1" class="fas fa-shield-alt text-white text-lg"></i>
+              </div>
+              <span id="sfx_DVRC_benefit_text_1" class="text-lg font-medium">Garantia de 7 dias</span>
+            </div>
+            <div id="sfx_DVRC_benefit_2" class="flex items-center justify-center space-x-3 text-white">
+              <div id="sfx_DVRC_benefit_icon_2" class="w-12 h-12 bg-blue-600 rounded-full flex items-center justify-center">
+                <i id="sfx_DVRC_icon_2" class="fas fa-bolt text-white text-lg"></i>
+              </div>
+              <span id="sfx_DVRC_benefit_text_2" class="text-lg font-medium">Acesso imediato</span>
+            </div>
+            <div id="sfx_DVRC_benefit_3" class="flex items-center justify-center space-x-3 text-white">
+              <div id="sfx_DVRC_benefit_icon_3" class="w-12 h-12 bg-purple-600 rounded-full flex items-center justify-center">
+                <i id="sfx_DVRC_icon_3" class="fas fa-certificate text-white text-lg"></i>
+              </div>
+              <span id="sfx_DVRC_benefit_text_3" class="text-lg font-medium">Certificado incluído</span>
+            </div>
+          </div>
+        </div>
+        <div id="sfx_DVRC_cta_section" class="space-y-6">
+          <div id="sfx_DVRC_primary_cta_container" class="mb-6">
+            <a href="#sfx_Y1M9_precos" id="sfx_DVRC_primary_cta" class="inline-flex items-center bg-green-600 hover:bg-green-500 text-white font-bold py-5 px-10 rounded-xl text-xl transition-all duration-300 group" data-type="link">
+              <i id="sfx_DVRC_rocket_icon" class="fas fa-rocket mr-3 text-2xl group-hover:scale-110 transition-transform duration-300"></i>
+              <span id="sfx_DVRC_primary_text">QUERO COMEÇAR AGORA</span>
+              <i id="sfx_DVRC_arrow_icon" class="fas fa-arrow-right ml-3 text-xl"></i>
+            </a>
+          </div>
+          <div id="sfx_DVRC_secondary_cta_container">
+            <a href="#sfx_0WJW_whatsapp_banner" id="sfx_DVRC_secondary_cta" class="inline-flex items-center bg-transparent text-white font-semibold py-4 px-8 rounded-xl text-lg transition-all duration-300 group" data-type="link" target="_self">
+              <i id="sfx_DVRC_whatsapp_icon" class="fab fa-whatsapp mr-3 text-2xl text-green-400"></i>
+              <span id="sfx_DVRC_secondary_text">Falar no WhatsApp</span>
+            </a>
+          </div>
+        </div>
+        <div id="sfx_DVRC_rating_container" class="mt-12 mb-8">
+          <div id="sfx_DVRC_rating_content" class="inline-flex items-center space-x-3 bg-gray-800 bg-opacity-50 rounded-xl px-6 py-4">
+            <div id="sfx_DVRC_stars" class="flex space-x-1">
+              <i id="sfx_DVRC_star_1" class="fas fa-star text-yellow-400 text-lg"></i>
+              <i id="sfx_DVRC_star_2" class="fas fa-star text-yellow-400 text-lg"></i>
+              <i id="sfx_DVRC_star_3" class="fas fa-star text-yellow-400 text-lg"></i>
+              <i id="sfx_DVRC_star_4" class="fas fa-star text-yellow-400 text-lg"></i>
+              <i id="sfx_DVRC_star_5" class="fas fa-star text-yellow-400 text-lg"></i>
+            </div>
+            <span id="sfx_DVRC_rating_text" class="text-white font-semibold">4.9/5</span>
+            <span id="sfx_DVRC_rating_count" class="text-gray-300">(alunos verificados)</span>
+          </div>
+        </div>
+        <div id="sfx_DVRC_trust_indicators" class="grid grid-cols-1 md:grid-cols-3 gap-6 max-w-4xl mx-auto">
+          <div id="sfx_DVRC_trust_1" class="flex items-center justify-center space-x-2 text-gray-400">
+            <i id="sfx_DVRC_trust_icon_1" class="fas fa-lock text-green-400"></i>
+            <span id="sfx_DVRC_trust_text_1" class="text-sm">Compra 100% Segura</span>
+          </div>
+          <div id="sfx_DVRC_trust_2" class="flex items-center justify-center space-x-2 text-gray-400">
+            <i id="sfx_DVRC_trust_icon_2" class="fas fa-users text-blue-400"></i>
+            <span id="sfx_DVRC_trust_text_2" class="text-sm">500+ Alunos Aprovam</span>
+          </div>
+          <div id="sfx_DVRC_trust_3" class="flex items-center justify-center space-x-2 text-gray-400">
+            <i id="sfx_DVRC_trust_icon_3" class="fas fa-infinity text-purple-400"></i>
+            <span id="sfx_DVRC_trust_text_3" class="text-sm">Acesso Vitalício</span>
+          </div>
+        </div>
+        <div id="sfx_DVRC_urgency_indicator" class="mt-16 text-center">
+          <div id="sfx_DVRC_urgency_content" class="inline-flex items-center px-4 py-2 bg-red-600 bg-opacity-20 rounded-lg border border-red-500 border-opacity-30">
+            <i id="sfx_DVRC_urgency_icon" class="fas fa-clock text-red-400 mr-2"></i>
+            <span id="sfx_DVRC_urgency_text" class="text-red-200 text-sm font-medium">Últimas vagas disponíveis • Garante já a sua!</span>
+          </div>
         </div>
       </div>
-      <div class="card-unidade">
-        <div class="foto"><img src="assets/volvo-d12d.webp" alt="Volvo EUI D12D"></div>
-        <div class="corpo">
-          <div class="marca">VOLVO</div>
-          <h4>Volvo EUI — D12D (Chinesinho)</h4>
-          <p>Conhecida como "Chinesinho", exige cuidados específicos no reparo.</p>
+      
+    </section>
+    
+
+    <section id="sfx_047U_beneficios" class="bg-white py-20 px-4">
+      
+      <div id="sfx_047U_container" class="max-w-7xl mx-auto">
+        <div id="sfx_047U_header" class="text-center mb-16">
+          <div id="sfx_047U_badge" class="inline-flex items-center px-4 py-2 bg-yellow-100 text-yellow-800 rounded-full text-sm font-semibold mb-6">
+            <i id="i-sfx-of029wnpy" class="fas fa-target mr-2"></i>
+            <span id="text-sfx-n8sjraz2r">BENEFÍCIOS EXCLUSIVOS</span>
+          </div>
+          <h2 id="sfx_047U_title_main" class="text-4xl md:text-5xl font-bold text-gray-900 mb-6">
+            <span id="text-sfx-mf3esde7p">Este curso é para você que</span>
+            <span id="span-sfx-79c3te6nd" class="text-yellow-500">&nbsp;deseja:</span>
+          </h2>
+          <p id="sfx_047U_subtitle" class="text-xl text-gray-600 max-w-3xl mx-auto leading-relaxed">Transforme sua oficina em uma máquina de fazer dinheiro com as técnicas mais avançadas de reparação de unidades injetoras</p>
+          <div id="sfx_047U_decorative_line" class="w-32 mx-auto mt-8"></div>
+        </div>
+        <div id="sfx_047U_grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+          <div id="sfx_047U_card_1" class="bg-white rounded-2xl p-8 shadow-lg hover:shadow-xl transition-all duration-400 border border-gray-200 group">
+            <div id="sfx_047U_icon_container_1" class="w-16 h-16 bg-yellow-400 rounded-xl flex items-center justify-center mb-6 mx-auto">
+              <i id="sfx_047U_icon_1" class="fas fa-wrench text-black text-2xl"></i>
+            </div>
+            <h3 id="sfx_047U_card_title_1" class="text-xl font-bold text-gray-900 mb-4 text-center">
+              <span id="text-sfx-ai7lnoe7u">Desmontar Unidades Injetoras com Precisão</span>
+            </h3>
+            <p id="sfx_047U_card_description_1" class="text-gray-600 text-center leading-relaxed">Aprenda o passo a passo para desmontar cada componente de forma segura e eficiente, evitando danos e garantindo a integridade das peças.</p>
+            <div id="sfx_047U_card_features_1" class="mt-6 space-y-2">
+              <div id="sfx_047U_feature_1_1" class="flex items-center text-sm text-gray-500">
+                <i id="i-sfx-v8ivtdu97" class="fas fa-check text-yellow-500 mr-2"></i>
+                <span id="span-sfx-b1zd40e0x">Técnicas profissionais</span>
+              </div>
+              <div id="sfx_047U_feature_1_2" class="flex items-center text-sm text-gray-500">
+                <i id="i-sfx-8xk2x1ej9" class="fas fa-check text-yellow-500 mr-2"></i>
+                <span id="span-sfx-37od3u0an">Ferramentas adequadas</span>
+              </div>
+            </div>
+          </div>
+          <div id="sfx_047U_card_2" class="bg-white rounded-2xl p-8 shadow-lg hover:shadow-xl transition-all duration-400 border border-gray-200 group">
+            <div id="sfx_047U_icon_container_2" class="w-16 h-16 bg-yellow-400 rounded-xl flex items-center justify-center mb-6 mx-auto">
+              <i id="sfx_047U_icon_2" class="fas fa-medal text-black text-2xl"></i>
+            </div>
+            <h3 id="sfx_047U_card_title_2" class="text-xl font-bold text-gray-900 mb-4 text-center">
+              <span id="text-sfx-4nh4bk4g1">Reparar com Excelência</span>
+            </h3>
+            <p id="sfx_047U_card_description_2" class="text-gray-600 text-center leading-relaxed">Identifique falhas e execute reparos com maestria, garantindo máxima performance e durabilidade dos componentes reparados.</p>
+            <div id="sfx_047U_card_features_2" class="mt-6 space-y-2">
+              <div id="sfx_047U_feature_2_1" class="flex items-center text-sm text-gray-500">
+                <i id="i-sfx-s2eqs3tth" class="fas fa-check text-yellow-500 mr-2"></i>
+                <span id="span-sfx-40qhhxe7f">Diagnóstico preciso</span>
+              </div>
+              <div id="sfx_047U_feature_2_2" class="flex items-center text-sm text-gray-500">
+                <i id="i-sfx-tobemif4d" class="fas fa-check text-yellow-500 mr-2"></i>
+                <span id="span-sfx-ru9ivexwt">Qualidade garantida</span>
+              </div>
+            </div>
+          </div>
+          <div id="sfx_047U_card_3" class="bg-white rounded-2xl p-8 shadow-lg hover:shadow-xl transition-all duration-400 border border-gray-200 group">
+            <div id="sfx_047U_icon_container_3" class="w-16 h-16 bg-yellow-400 rounded-xl flex items-center justify-center mb-6 mx-auto">
+              <i id="sfx_047U_icon_3" class="fas fa-clipboard-check text-black text-2xl"></i>
+            </div>
+            <h3 id="sfx_047U_card_title_3" class="text-xl font-bold text-gray-900 mb-4 text-center">
+              <span id="text-sfx-k4mlgv64v">Testar e Validar Resultados</span>
+            </h3>
+            <p id="sfx_047U_card_description_3" class="text-gray-600 text-center leading-relaxed">Realize testes profissionais e entregue um serviço impecável, validando cada reparo antes da entrega ao cliente.</p>
+            <div id="sfx_047U_card_features_3" class="mt-6 space-y-2">
+              <div id="sfx_047U_feature_3_1" class="flex items-center text-sm text-gray-500">
+                <i id="i-sfx-dwxpbvjoz" class="fas fa-check text-yellow-500 mr-2"></i>
+                <span id="span-sfx-zz0j77wbp">Testes rigorosos</span>
+              </div>
+              <div id="sfx_047U_feature_3_2" class="flex items-center text-sm text-gray-500">
+                <i id="i-sfx-sz00pov0m" class="fas fa-check text-yellow-500 mr-2"></i>
+                <span id="span-sfx-nnw7gpxiv">Resultados comprovados</span>
+              </div>
+            </div>
+          </div>
+          <div id="sfx_047U_card_4" class="bg-white rounded-2xl p-8 shadow-lg hover:shadow-xl transition-all duration-400 border border-gray-200 group">
+            <div id="sfx_047U_icon_container_4" class="w-16 h-16 bg-yellow-400 rounded-xl flex items-center justify-center mb-6 mx-auto">
+              <i id="sfx_047U_icon_4" class="fas fa-chart-line text-black text-2xl"></i>
+            </div>
+            <h3 id="sfx_047U_card_title_4" class="text-xl font-bold text-gray-900 mb-4 text-center">
+              <span id="text-sfx-knsgs5ued">Aumentar Seu Faturamento</span>
+            </h3>
+            <p id="sfx_047U_card_description_4" class="text-gray-600 text-center leading-relaxed">Transforme seu conhecimento em uma fonte robusta de lucro, multiplicando seus ganhos com um serviço de alto valor agregado.</p>
+            <div id="sfx_047U_card_features_4" class="mt-6 space-y-2">
+              <div id="sfx_047U_feature_4_1" class="flex items-center text-sm text-gray-500">
+                <i id="i-sfx-u59v08q63" class="fas fa-check text-yellow-500 mr-2"></i>
+                <span id="span-sfx-9f96wezhb">Alta margem de lucro</span>
+              </div>
+              <div id="sfx_047U_feature_4_2" class="flex items-center text-sm text-gray-500">
+                <i id="i-sfx-ynm9k0lf3" class="fas fa-check text-yellow-500 mr-2"></i>
+                <span id="span-sfx-b4pwb1r3x">Mercado em expansão</span>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div id="sfx_047U_bottom_cta" class="text-center mt-16">
+          <div id="sfx_047U_stats_wrapper" class="flex justify-center items-center space-x-8 mb-8">
+            <div id="sfx_047U_stat_1" class="text-center">
+              <div id="sfx_047U_stat_number_1" class="text-3xl font-bold text-yellow-500">
+                <span id="text-sfx-e9ju684co">+300%</span>
+              </div>
+              <div id="sfx_047U_stat_label_1" class="text-gray-600 text-sm">
+                <span id="text-sfx-6ugcd9y60">Aumento no Faturamento</span>
+              </div>
+            </div>
+            <div id="sfx_047U_separator_1" class="w-px h-12 bg-gray-300"></div>
+            <div id="sfx_047U_stat_2" class="text-center">
+              <div id="sfx_047U_stat_number_2" class="text-3xl font-bold text-yellow-500">
+                <span id="text-sfx-kn0zyic3r">500+</span>
+              </div>
+              <div id="sfx_047U_stat_label_2" class="text-gray-600 text-sm">
+                <span id="text-sfx-8pgcouvtt">Oficinas Transformadas</span>
+              </div>
+            </div>
+            <div id="sfx_047U_separator_2" class="w-px h-12 bg-gray-300"></div>
+            <div id="sfx_047U_stat_3" class="text-center">
+              <div id="sfx_047U_stat_number_3" class="text-3xl font-bold text-yellow-500">
+                <span id="text-sfx-dypr32qte">98%</span>
+              </div>
+              <div id="sfx_047U_stat_label_3" class="text-gray-600 text-sm">
+                <span id="text-sfx-6nb0yc5dd">Taxa de Sucesso</span>
+              </div>
+            </div>
+          </div>
+          <p id="sfx_047U_bottom_text" class="text-lg text-gray-600 mb-8 max-w-2xl mx-auto">Junte-se aos profissionais que já descobriram o segredo para multiplicar seus lucros com reparação de unidades injetoras</p>
+          <button id="sfx_047U_cta_button" class="bg-yellow-400 hover:bg-yellow-500 text-black font-bold py-4 px-8 rounded-xl text-lg transition-all duration-300 transform hover:scale-105 hover:shadow-lg" type="scroll" data-type="scroll" target="_self" actionValue="sfx_Y1M9_precos">
+            <i id="i-sfx-28p9nvofu" class="fas fa-rocket mr-2"></i>
+            <span id="text-sfx-bnoau3w9p">QUERO TRANSFORMAR MINHA OFICINA</span>
+          </button>
         </div>
       </div>
-      <div class="card-unidade">
-        <div class="foto"><img src="assets/volvo-d12ac.webp" alt="Volvo EUI D12A/C"></div>
-        <div class="corpo">
-          <div class="marca">VOLVO</div>
-          <h4>Volvo EUI — D12A/C</h4>
-          <p>Versão clássica, ainda muito presente no mercado nacional.</p>
+      
+    </section>
+    
+
+    <section id="sfx_NQRH_conteudo_curso" class="bg-gray-100 py-20 px-4">
+      
+      <div id="sfx_NQRH_container" class="max-w-7xl mx-auto">
+        <div id="sfx_NQRH_header" class="text-center mb-16">
+          <div id="sfx_NQRH_badge" class="inline-flex items-center px-6 py-3 bg-yellow-400 text-black rounded-full text-sm font-bold mb-8">
+            <i id="i-sfx-mkmcfr4wr" class="fas fa-graduation-cap mr-2"></i>
+            <span id="text-sfx-v2d2z3oty">CONTEÚDO EXCLUSIVO</span>
+          </div>
+          <h2 id="sfx_NQRH_main_title" class="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 mb-6">
+            <span id="text-sfx-caj9hqwmh">O que você vai</span>
+            <span id="span-sfx-lcyqrdcu5" class="text-yellow-500">&nbsp;aprender:</span>
+          </h2>
+          <div id="sfx_NQRH_highlight_line" class="w-40 mx-auto mb-8"></div>
+          <p id="sfx_NQRH_subtitle_text" class="text-xl md:text-2xl text-gray-700 max-w-4xl mx-auto leading-relaxed mb-12">Com vídeo aulas didáticas e detalhadas, você terá acesso ao método completo da Alemão Diesel,
+            <span>como se estivesse aprendendo lado a lado com nossos especialistas.</span>
+          </p>
+          <div id="sfx_NQRH_method_box" class="max-w-4xl mx-auto rounded-2xl p-8 mb-16">
+            <div id="sfx_NQRH_method_content" class="grid grid-cols-1 md:grid-cols-3 gap-6 items-center">
+              <div id="sfx_NQRH_method_feature_1" class="text-center">
+                <div id="sfx_NQRH_method_icon_1" class="w-16 h-16 bg-yellow-400 rounded-full flex items-center justify-center mx-auto mb-4">
+                  <i id="i-sfx-wa5re3bhd" class="fas fa-video text-black text-2xl"></i>
+                </div>
+                <h3 id="sfx_NQRH_method_title_1" class="font-bold text-gray-900 mb-2">
+                  <span id="text-sfx-g3c136zvj">Vídeo Aulas</span>
+                </h3>
+                <p id="sfx_NQRH_method_desc_1" class="text-gray-600 text-sm">Qualidade profissional em cada detalhe</p>
+              </div>
+              <div id="sfx_NQRH_method_feature_2" class="text-center">
+                <div id="sfx_NQRH_method_icon_2" class="w-16 h-16 bg-yellow-400 rounded-full flex items-center justify-center mx-auto mb-4">
+                  <i id="i-sfx-omo9qvt2v" class="fas fa-tools text-black text-2xl"></i>
+                </div>
+                <h3 id="sfx_NQRH_method_title_2" class="font-bold text-gray-900 mb-2">
+                  <span id="text-sfx-3tcs2o27q">Apostilas Técnicas</span>
+                </h3>
+                <p id="sfx_NQRH_method_desc_2" class="text-gray-600 text-sm">Passo a passo detalhado</p>
+              </div>
+              <div id="sfx_NQRH_method_feature_3" class="text-center">
+                <div id="sfx_NQRH_method_icon_3" class="w-16 h-16 bg-yellow-400 rounded-full flex items-center justify-center mx-auto mb-4">
+                  <i id="i-sfx-w8g17vtmq" class="fas fa-certificate text-black text-2xl"></i>
+                </div>
+                <h3 id="sfx_NQRH_method_title_3" class="font-bold text-gray-900 mb-2">
+                  <span id="text-sfx-41cnq1zoe">Certificado</span>
+                </h3>
+                <p id="sfx_NQRH_method_desc_3" class="text-gray-600 text-sm">Reconhecimento profissional</p>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div id="sfx_NQRH_rodoviaria_section" class="mb-20">
+          <div id="sfx_NQRH_section_header" class="text-center mb-12">
+            <h3 id="sfx_NQRH_section_title" class="text-3xl md:text-4xl font-bold text-gray-900 mb-4">
+              <span id="span-sfx-4dsdizd3b" class="text-yellow-500">Linha Rodoviária:</span>
+              <span id="text-sfx-vjlw7hpxx">&nbsp;Domine as Principais Unidades</span>
+            </h3>
+            <p id="sfx_NQRH_section_desc" class="text-lg text-gray-600 max-w-3xl mx-auto">Aprenda a reparar as unidades injetoras mais utilizadas no mercado rodoviário brasileiro</p>
+          </div>
+          <div id="sfx_NQRH_grid_container" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+            <div id="sfx_NQRH_unit_card_1" class="bg-white rounded-2xl overflow-hidden shadow-lg hover:shadow-2xl transition-all duration-400">
+              <div id="sfx_NQRH_unit_image_1" class="relative overflow-hidden">
+                <img src="assets/volvo-d13.webp" alt="Volvo EUI D13" id="sfx_NQRH_unit_img_1" class="w-full h-48 object-cover transition-transform duration-300" data-optimize="false" />
+                <div id="sfx_NQRH_unit_badge_1" class="absolute top-4 left-4 bg-yellow-400 text-black px-3 py-1 rounded-full text-sm font-bold">
+                  <span id="text-sfx-v4fw4f7es">VOLVO</span>
+                </div>
+              </div>
+              <div id="sfx_NQRH_unit_content_1" class="p-6">
+                <h4 id="sfx_NQRH_unit_title_1" class="text-xl font-bold text-gray-900 mb-3">
+                  <span id="text-sfx-5mm5a4sry">Volvo EUI - D13</span>
+                </h4>
+                <p id="sfx_NQRH_unit_desc_1" class="text-gray-600 mb-4 text-sm">Unidade injetora mais utilizada em caminhões Volvo modernos. Aprenda técnicas específicas de desmontagem e reparo.</p>
+                <ul id="sfx_NQRH_unit_features_1" class="space-y-2">
+                  <div id="sfx_NQRH_feature_1_1" class="flex items-center text-sm text-gray-600">
+                    <i id="i-sfx-cva3z7eef" class="fas fa-check text-yellow-500 mr-2"></i>
+                    <span id="span-sfx-urjsk6bkd">Desmontagem completa</span>
+                  </div>
+                  <div id="sfx_NQRH_feature_1_2" class="flex items-center text-sm text-gray-600">
+                    <i id="i-sfx-m0dahio01" class="fas fa-check text-yellow-500 mr-2"></i>
+                    <span id="span-sfx-venwmcey4">Testes de funcionamento</span>
+                  </div>
+                </ul>
+              </div>
+            </div>
+            <div id="sfx_NQRH_unit_card_2" class="bg-white rounded-2xl overflow-hidden shadow-lg hover:shadow-2xl transition-all duration-400">
+              <div id="sfx_NQRH_unit_image_2" class="relative overflow-hidden">
+                <img src="assets/volvo-d12d.webp" alt="Volvo EUI D12D" id="sfx_NQRH_unit_img_2" class="w-full h-48 object-cover transition-transform duration-300" data-optimize="false" />
+                <div id="sfx_NQRH_unit_badge_2" class="absolute top-4 left-4 bg-red-500 text-white px-3 py-1 rounded-full text-sm font-bold">
+                  <span id="text-sfx-96cqo0bhx">VOLVO</span>
+                </div>
+              </div>
+              <div id="sfx_NQRH_unit_content_2" class="p-6">
+                <h4 id="sfx_NQRH_unit_title_2" class="text-xl font-bold text-gray-900 mb-3">
+                  <span id="text-sfx-8xl67t1bm">Volvo EUI - D12D (Chinesinho)</span>
+                </h4>
+                <p id="sfx_NQRH_unit_desc_2" class="text-gray-600 mb-4 text-sm">Conhecida como "Chinesinho", esta unidade possui características específicas que requerem cuidados especiais.</p>
+                <ul id="sfx_NQRH_unit_features_2" class="space-y-2">
+                  <div id="sfx_NQRH_feature_2_1" class="flex items-center text-sm text-gray-600">
+                    <i id="i-sfx-zgk2f08i3" class="fas fa-check text-yellow-500 mr-2"></i>
+                    <span id="span-sfx-3347vbyzw">Técnicas específicas</span>
+                  </div>
+                  <div id="sfx_NQRH_feature_2_2" class="flex items-center text-sm text-gray-600">
+                    <i id="i-sfx-6iaxfh1fd" class="fas fa-check text-yellow-500 mr-2"></i>
+                    <span id="span-sfx-qj08l31dg">Cuidados especiais</span>
+                  </div>
+                </ul>
+              </div>
+            </div>
+            <div id="sfx_NQRH_unit_card_3" class="bg-white rounded-2xl overflow-hidden shadow-lg hover:shadow-2xl transition-all duration-400">
+              <div id="sfx_NQRH_unit_image_3" class="relative overflow-hidden">
+                <img src="assets/volvo-d12ac.webp" alt="Volvo EUI D12A/C" id="sfx_NQRH_unit_img_3" class="w-full h-48 object-cover transition-transform duration-300" data-optimize="false" />
+                <div id="sfx_NQRH_unit_badge_3" class="absolute top-4 left-4 bg-green-500 text-white px-3 py-1 rounded-full text-sm font-bold">
+                  <span id="text-sfx-533tnfqhy">VOLVO</span>
+                </div>
+              </div>
+              <div id="sfx_NQRH_unit_content_3" class="p-6">
+                <h4 id="sfx_NQRH_unit_title_3" class="text-xl font-bold text-gray-900 mb-3">
+                  <span id="text-sfx-uem7x0ckn">Volvo EUI - D12A/C</span>
+                </h4>
+                <p id="sfx_NQRH_unit_desc_3" class="text-gray-600 mb-4 text-sm">Versões clássicas das unidades Volvo, ainda muito presentes no mercado nacional.</p>
+                <ul id="sfx_NQRH_unit_features_3" class="space-y-2">
+                  <div id="sfx_NQRH_feature_3_1" class="flex items-center text-sm text-gray-600">
+                    <i id="i-sfx-h23kavpj9" class="fas fa-check text-yellow-500 mr-2"></i>
+                    <span id="span-sfx-ew0c7uefb">Reparo tradicional</span>
+                  </div>
+                  <div id="sfx_NQRH_feature_3_2" class="flex items-center text-sm text-gray-600">
+                    <i id="i-sfx-y9xkbgu27" class="fas fa-check text-yellow-500 mr-2"></i>
+                    <span id="span-sfx-8nbug459x">Alta demanda</span>
+                  </div>
+                </ul>
+              </div>
+            </div>
+            <div id="sfx_NQRH_unit_card_4" class="bg-white rounded-2xl overflow-hidden shadow-lg hover:shadow-2xl transition-all duration-400">
+              <div id="sfx_NQRH_unit_image_4" class="relative overflow-hidden">
+                <img src="assets/mercedes-up.webp" alt="Mercedes UP" id="sfx_NQRH_unit_img_4" class="w-full h-48 object-cover transition-transform duration-300" data-optimize="false" />
+                <div id="sfx_NQRH_unit_badge_4" class="absolute top-4 left-4 bg-purple-500 text-white px-3 py-1 rounded-full text-sm font-bold">
+                  <span id="text-sfx-aske4lgzu">MERCEDES</span>
+                </div>
+              </div>
+              <div id="sfx_NQRH_unit_content_4" class="p-6">
+                <h4 id="sfx_NQRH_unit_title_4" class="text-xl font-bold text-gray-900 mb-3">
+                  <span id="text-sfx-3x53f4f2v">Mercedes UP</span>
+                </h4>
+                <p id="sfx_NQRH_unit_desc_4" class="text-gray-600 mb-4 text-sm">Unidade injetora de alta precisão utilizada em caminhões Mercedes-Benz de última geração.</p>
+                <ul id="sfx_NQRH_unit_features_4" class="space-y-2">
+                  <div id="sfx_NQRH_feature_4_1" class="flex items-center text-sm text-gray-600">
+                    <i id="i-sfx-kocrne6u6" class="fas fa-check text-yellow-500 mr-2"></i>
+                    <span id="span-sfx-u69hs60ov">Tecnologia avançada</span>
+                  </div>
+                  <div id="sfx_NQRH_feature_4_2" class="flex items-center text-sm text-gray-600">
+                    <i id="i-sfx-pnzjafl50" class="fas fa-check text-yellow-500 mr-2"></i>
+                    <span id="span-sfx-bhkvaircm">Alto valor agregado</span>
+                  </div>
+                </ul>
+              </div>
+            </div>
+            <div id="sfx_NQRH_unit_card_5" class="bg-white rounded-2xl overflow-hidden shadow-lg hover:shadow-2xl transition-all duration-400">
+              <div id="sfx_NQRH_unit_image_5" class="relative overflow-hidden">
+                <img src="assets/scania-ui.webp" alt="Scania UI" id="sfx_NQRH_unit_img_5" class="w-full h-48 object-cover transition-transform duration-300" data-optimize="false" />
+                <div id="sfx_NQRH_unit_badge_5" class="absolute top-4 left-4 bg-orange-500 text-white px-3 py-1 rounded-full text-sm font-bold">
+                  <span id="text-sfx-m7bqbtdwt">SCANIA</span>
+                </div>
+              </div>
+              <div id="sfx_NQRH_unit_content_5" class="p-6">
+                <h4 id="sfx_NQRH_unit_title_5" class="text-xl font-bold text-gray-900 mb-3">
+                  <span id="text-sfx-591j9j4iq">Scania UI</span>
+                </h4>
+                <p id="sfx_NQRH_unit_desc_5" class="text-gray-600 mb-4 text-sm">Unidade injetora robusta da Scania, conhecida pela durabilidade e performance superior.</p>
+                <ul id="sfx_NQRH_unit_features_5" class="space-y-2">
+                  <div id="sfx_NQRH_feature_5_1" class="flex items-center text-sm text-gray-600">
+                    <i id="i-sfx-qj55w8n10" class="fas fa-check text-yellow-500 mr-2"></i>
+                    <span id="span-sfx-njo8wwsds">Durabilidade superior</span>
+                  </div>
+                  <div id="sfx_NQRH_feature_5_2" class="flex items-center text-sm text-gray-600">
+                    <i id="i-sfx-fkt32tw36" class="fas fa-check text-yellow-500 mr-2"></i>
+                    <span id="span-sfx-8fwrhvr78">Performance garantida</span>
+                  </div>
+                </ul>
+              </div>
+            </div>
+            <div id="sfx_NQRH_unit_card_6" class="bg-white rounded-2xl overflow-hidden shadow-lg hover:shadow-2xl transition-all duration-400">
+              <div id="sfx_NQRH_unit_image_6" class="relative overflow-hidden">
+                <img src="assets/iveco-ui.webp" alt="Iveco UI" id="sfx_NQRH_unit_img_6" class="w-full h-48 object-cover transition-transform duration-300" data-optimize="false" />
+                <div id="sfx_NQRH_unit_badge_6" class="absolute top-4 left-4 bg-blue-600 text-white px-3 py-1 rounded-full text-sm font-bold">
+                  <span id="text-sfx-5uey7o3vw">IVECO</span>
+                </div>
+              </div>
+              <div id="sfx_NQRH_unit_content_6" class="p-6">
+                <h4 id="sfx_NQRH_unit_title_6" class="text-xl font-bold text-gray-900 mb-3">
+                  <span id="text-sfx-bm3hcx568">Iveco UI</span>
+                </h4>
+                <p id="sfx_NQRH_unit_desc_6" class="text-gray-600 mb-4 text-sm">Unidade injetora de tecnologia europeia, utilizada em caminhões Iveco com características únicas.</p>
+                <ul id="sfx_NQRH_unit_features_6" class="space-y-2">
+                  <div id="sfx_NQRH_feature_6_1" class="flex items-center text-sm text-gray-600">
+                    <i id="i-sfx-sbdwaftwo" class="fas fa-check text-yellow-500 mr-2"></i>
+                    <span id="span-sfx-u0nhw31hq">Tecnologia europeia</span>
+                  </div>
+                  <div id="sfx_NQRH_feature_6_2" class="flex items-center text-sm text-gray-600">
+                    <i id="i-sfx-5nnq25cf6" class="fas fa-check text-yellow-500 mr-2"></i>
+                    <span id="span-sfx-gmf5cy7us">Características únicas</span>
+                  </div>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div id="sfx_NQRH_summary" class="text-center bg-yellow-50 rounded-2xl p-8">
+          <h3 id="sfx_NQRH_summary_title" class="text-2xl font-bold text-gray-900 mb-4">
+            <span id="span-sfx-j430zxy9v" class="text-yellow-600">6 Unidades Diferentes</span>
+            <span id="text-sfx-z9pn2pqik">&nbsp;+ Método Completo</span>
+          </h3>
+          <p id="sfx_NQRH_summary_desc" class="text-gray-700 mb-6 max-w-3xl mx-auto">Domine as principais unidades injetoras do mercado rodoviário e transforme sua oficina em uma referência no setor</p>
+          <div id="sfx_NQRH_summary_stats" class="flex justify-center space-x-8">
+            <div id="sfx_NQRH_summary_stat_1" class="text-center">
+              <div id="sfx_NQRH_summary_number_1" class="text-3xl font-bold text-yellow-600">
+                <span id="text-sfx-82g4xyxov">20+</span>
+              </div>
+              <div id="sfx_NQRH_summary_label_1" class="text-gray-600 text-sm">
+                <span id="text-sfx-a1khghu37">Horas de Conteúdo</span>
+              </div>
+            </div>
+            <div id="sfx_NQRH_summary_stat_2" class="text-center">
+              <div id="sfx_NQRH_summary_number_2" class="text-3xl font-bold text-yellow-600">
+                <span id="text-sfx-llamnkvwm">6</span>
+              </div>
+              <div id="sfx_NQRH_summary_label_2" class="text-gray-600 text-sm">
+                <span id="text-sfx-gnsw9s8rt">Unidades Diferentes</span>
+              </div>
+            </div>
+            <div id="sfx_NQRH_summary_stat_3" class="text-center">
+              <div id="sfx_NQRH_summary_number_3" class="text-3xl font-bold text-yellow-600">
+                <span id="text-sfx-iqfoiasqv">100%</span>
+              </div>
+              <div id="sfx_NQRH_summary_label_3" class="text-gray-600 text-sm">
+                <span id="text-sfx-tknodtcab">Aulas Práticas</span>
+              </div>
+            </div>
+          </div>
         </div>
       </div>
-      <div class="card-unidade">
-        <div class="foto"><img src="assets/mercedes-up.webp" alt="Mercedes UP"></div>
-        <div class="corpo">
-          <div class="marca">MERCEDES</div>
-          <h4>Mercedes UP</h4>
-          <p>Unidade de alta precisão usada em caminhões Mercedes-Benz de última geração.</p>
+      
+    </section>
+    
+
+    <section id="sfx_5MKF_linha_cat" class="bg-white py-20 px-4">
+      
+      <div id="sfx_5MKF_container" class="max-w-7xl mx-auto">
+        <div id="sfx_5MKF_header" class="text-center mb-16">
+          <div id="sfx_5MKF_section_badge" class="inline-flex items-center px-6 py-3 bg-yellow-400 text-black rounded-full text-sm font-bold mb-8">
+            <i id="i-sfx-jyt78l6lg" class="fas fa-industry mr-2"></i>
+            <span id="text-sfx-dhsfwbswy">LINHA CATERPILLAR</span>
+          </div>
+          <h2 id="sfx_5MKF_cat_section_title" class="text-4xl md:text-5xl font-bold text-gray-900 mb-6">
+            <span id="span-sfx-eu7u3y3li" class="text-yellow-500">Linha CAT:&nbsp;</span>
+            <span id="text-sfx-r4wv252zu">Domine a Linha Amarela</span>
+          </h2>
+          <p id="sfx_5MKF_cat_section_desc" class="text-xl md:text-2xl text-gray-700 max-w-4xl mx-auto leading-relaxed mb-12">Aprenda a reparar as unidades injetoras Caterpillar mais utilizadas em máquinas pesadas</p>
+          <div id="sfx_5MKF_highlight_box" class="max-w-4xl mx-auto rounded-2xl p-8 mb-16">
+            <div id="sfx_5MKF_highlight_content" class="grid grid-cols-1 md:grid-cols-3 gap-6 items-center">
+              <div id="sfx_5MKF_highlight_feature_1" class="text-center">
+                <div id="sfx_5MKF_highlight_icon_1" class="w-16 h-16 bg-yellow-400 rounded-full flex items-center justify-center mx-auto mb-4">
+                  <i id="i-sfx-u88zlfz9f" class="fas fa-cogs text-black text-2xl"></i>
+                </div>
+                <h3 id="sfx_5MKF_highlight_title_1" class="font-bold text-gray-900 mb-2">
+                  <span id="text-sfx-ab5m6tamy">Tecnologia CAT</span>
+                </h3>
+                <p id="sfx_5MKF_highlight_desc_1" class="text-gray-600 text-sm">Sistemas avançados de máquinas</p>
+              </div>
+              <div id="sfx_5MKF_highlight_feature_2" class="text-center">
+                <div id="sfx_5MKF_highlight_icon_2" class="w-16 h-16 bg-yellow-400 rounded-full flex items-center justify-center mx-auto mb-4">
+                  <i id="i-sfx-xoux24jf2" class="fas fa-dollar-sign text-black text-2xl"></i>
+                </div>
+                <h3 id="sfx_5MKF_highlight_title_2" class="font-bold text-gray-900 mb-2">
+                  <span id="text-sfx-8blrouh5o">Alto Valor</span>
+                </h3>
+                <p id="sfx_5MKF_highlight_desc_2" class="text-gray-600 text-sm">Reparos de alta lucratividade</p>
+              </div>
+              <div id="sfx_5MKF_highlight_feature_3" class="text-center">
+                <div id="sfx_5MKF_highlight_icon_3" class="w-16 h-16 bg-yellow-400 rounded-full flex items-center justify-center mx-auto mb-4">
+                  <i id="i-sfx-lmgrzuv5f" class="fas fa-trophy text-black text-2xl"></i>
+                </div>
+                <h3 id="sfx_5MKF_highlight_title_3" class="font-bold text-gray-900 mb-2">
+                  <span id="text-sfx-q7mnp0cgo">Especialização</span>
+                </h3>
+                <p id="sfx_5MKF_highlight_desc_3" class="text-gray-600 text-sm">Diferencial competitivo</p>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div id="sfx_5MKF_cat_grid_container" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 mb-16">
+          <div id="sfx_5MKF_cat_card_1" class="bg-white rounded-2xl overflow-hidden shadow-lg hover:shadow-2xl transition-all duration-400">
+            <div id="sfx_5MKF_cat_image_1" class="relative overflow-hidden">
+              <img src="assets/cat-c7c9.webp" alt="Caterpillar C7/C9" id="sfx_5MKF_cat_img_1" class="w-full h-48 object-cover transition-transform duration-300" data-optimize="false" />
+              <div id="sfx_5MKF_cat_badge_1" class="absolute top-4 left-4 bg-yellow-500 text-black px-3 py-1 rounded-full text-sm font-bold">
+                <span id="text-sfx-gcfslurpt">EFICIENTE</span>
+              </div>
+              <div id="sfx_5MKF_cat_icon_container_1" class="absolute top-4 right-4">
+                <div id="sfx_5MKF_cat_icon_1" class="w-12 h-12 bg-black bg-opacity-70 rounded-full flex items-center justify-center">
+                  <i id="i-sfx-vkdrm8qwv" class="fas fa-wrench text-yellow-400 text-lg"></i>
+                </div>
+              </div>
+            </div>
+            <div id="sfx_5MKF_cat_content_1" class="p-6">
+              <h4 id="sfx_5MKF_cat_title_1" class="text-xl font-bold text-gray-900 mb-3">
+                <span id="text-sfx-2nk2xk04i">Caterpillar C7/C9</span>
+              </h4>
+              <p id="sfx_5MKF_cat_desc_1" class="text-gray-600 mb-4 text-sm">Motores amplamente utilizados em equipamentos da Caterpillar. Aprenda técnicas específicas para estas unidades versáteis.</p>
+              <ul id="sfx_5MKF_cat_features_1" class="space-y-2">
+                <div id="sfx_5MKF_cat_feature_1_1" class="flex items-center text-sm text-gray-600">
+                  <i id="i-sfx-schluutfm" class="fas fa-check text-yellow-500 mr-2"></i>
+                  <span id="span-sfx-1jwjmjm21">Desmontagem especializada</span>
+                </div>
+                <div id="sfx_5MKF_cat_feature_1_2" class="flex items-center text-sm text-gray-600">
+                  <i id="i-sfx-esgdx0y0s" class="fas fa-check text-yellow-500 mr-2"></i>
+                  <span id="span-sfx-729s8na88">Calibração precisa</span>
+                </div>
+                <div id="sfx_5MKF_cat_feature_1_3" class="flex items-center text-sm text-gray-600">
+                  <i id="i-sfx-hzrvxsa2p" class="fas fa-check text-yellow-500 mr-2"></i>
+                  <span id="span-sfx-iowv7403x">Testes industriais</span>
+                </div>
+              </ul>
+              <div id="sfx_5MKF_cat_stats_1" class="mt-4 pt-4 border-t border-gray-200">
+                <div id="sfx_5MKF_cat_stat_grid_1" class="grid grid-cols-2 gap-4 text-center">
+                  <div id="sfx_5MKF_cat_stat_1_1">
+                    <div id="sfx_5MKF_cat_stat_number_1_1" class="text-lg font-bold text-yellow-600">
+                      <span id="text-sfx-aafby5p3a">5h</span>
+                    </div>
+                    <div id="sfx_5MKF_cat_stat_label_1_1" class="text-xs text-gray-500">
+                      <span id="text-sfx-5pm8k98jy">Conteúdo</span>
+                    </div>
+                  </div>
+                  <div id="sfx_5MKF_cat_stat_1_2">
+                    <div id="sfx_5MKF_cat_stat_number_1_2" class="text-lg font-bold text-yellow-600">
+                      <span id="text-sfx-m0tsisy25">R$ 1.8k</span>
+                    </div>
+                    <div id="sfx_5MKF_cat_stat_label_1_2" class="text-xs text-gray-500">
+                      <span id="text-sfx-0k7ida3u2">Valor Médio</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div id="sfx_5MKF_cat_card_2" class="bg-white rounded-2xl overflow-hidden shadow-lg hover:shadow-2xl transition-all duration-400">
+            <div id="sfx_5MKF_cat_image_2" class="relative overflow-hidden">
+              <img src="assets/cat-c15c18.webp" alt="Caterpillar C15/C18" id="sfx_5MKF_cat_img_2" class="w-full h-48 object-cover transition-transform duration-300" data-optimize="false" />
+              <div id="sfx_5MKF_cat_badge_2" class="absolute top-4 left-4 bg-red-500 text-white px-3 py-1 rounded-full text-sm font-bold">
+                <span id="text-sfx-cc6q7v57z">POTENTE</span>
+              </div>
+              <div id="sfx_5MKF_cat_icon_container_2" class="absolute top-4 right-4">
+                <div id="sfx_5MKF_cat_icon_2" class="w-12 h-12 bg-black bg-opacity-70 rounded-full flex items-center justify-center">
+                  <i id="i-sfx-k6s550k9y" class="fas fa-cog text-yellow-400 text-lg"></i>
+                </div>
+              </div>
+            </div>
+            <div id="sfx_5MKF_cat_content_2" class="p-6">
+              <h4 id="sfx_5MKF_cat_title_2" class="text-xl font-bold text-gray-900 mb-3">
+                <span id="text-sfx-gusaa2eve">Caterpillar C15/C18</span>
+              </h4>
+              <p id="sfx_5MKF_cat_desc_2" class="text-gray-600 mb-4 text-sm">Motores de alta performance utilizados em equipamentos pesados. Tecnologia avançada que exige conhecimento especializado.</p>
+              <ul id="sfx_5MKF_cat_features_2" class="space-y-2">
+                <div id="sfx_5MKF_cat_feature_2_1" class="flex items-center text-sm text-gray-600">
+                  <i id="i-sfx-p4mzihk2w" class="fas fa-check text-yellow-500 mr-2"></i>
+                  <span id="span-sfx-fjwp8ypu7">Alta complexidade</span>
+                </div>
+                <div id="sfx_5MKF_cat_feature_2_2" class="flex items-center text-sm text-gray-600">
+                  <i id="i-sfx-9g5y7o74h" class="fas fa-check text-yellow-500 mr-2"></i>
+                  <span id="span-sfx-48ihz010y">Eletrônica avançada</span>
+                </div>
+                <div id="sfx_5MKF_cat_feature_2_3" class="flex items-center text-sm text-gray-600">
+                  <i id="i-sfx-nk312uyvn" class="fas fa-check text-yellow-500 mr-2"></i>
+                  <span id="span-sfx-zf86h6dx8">Máxima precisão</span>
+                </div>
+              </ul>
+              <div id="sfx_5MKF_cat_stats_2" class="mt-4 pt-4 border-t border-gray-200">
+                <div id="sfx_5MKF_cat_stat_grid_2" class="grid grid-cols-2 gap-4 text-center">
+                  <div id="sfx_5MKF_cat_stat_2_1">
+                    <div id="sfx_5MKF_cat_stat_number_2_1" class="text-lg font-bold text-yellow-600">
+                      <span id="text-sfx-nsxw11ne7">8h</span>
+                    </div>
+                    <div id="sfx_5MKF_cat_stat_label_2_1" class="text-xs text-gray-500">
+                      <span id="text-sfx-sy6hct37i">Conteúdo</span>
+                    </div>
+                  </div>
+                  <div id="sfx_5MKF_cat_stat_2_2">
+                    <div id="sfx_5MKF_cat_stat_number_2_2" class="text-lg font-bold text-yellow-600">
+                      <span id="text-sfx-q59j3r193">R$ 3.5k</span>
+                    </div>
+                    <div id="sfx_5MKF_cat_stat_label_2_2" class="text-xs text-gray-500">
+                      <span id="text-sfx-6ae2t7gii">Valor Médio</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div id="sfx_5MKF_cat_card_3" class="bg-white rounded-2xl overflow-hidden shadow-lg hover:shadow-2xl transition-all duration-400">
+            <div id="sfx_5MKF_cat_image_3" class="relative overflow-hidden">
+              <img src="assets/cat-3126b.webp" alt="Caterpillar 3126-B" id="sfx_5MKF_cat_img_3" class="w-full h-48 object-cover transition-transform duration-300" data-optimize="false" />
+              <div id="sfx_5MKF_cat_badge_3" class="absolute top-4 left-4 bg-green-600 text-white px-3 py-1 rounded-full text-sm font-bold">
+                <span id="text-sfx-2s564cjml">CONFIÁVEL</span>
+              </div>
+              <div id="sfx_5MKF_cat_icon_container_3" class="absolute top-4 right-4">
+                <div id="sfx_5MKF_cat_icon_3" class="w-12 h-12 bg-black bg-opacity-70 rounded-full flex items-center justify-center">
+                  <i id="i-sfx-cknrdxgrr" class="fas fa-tools text-yellow-400 text-lg"></i>
+                </div>
+              </div>
+            </div>
+            <div id="sfx_5MKF_cat_content_3" class="p-6">
+              <h4 id="sfx_5MKF_cat_title_3" class="text-xl font-bold text-gray-900 mb-3">
+                <span id="text-sfx-q25jnz093">Caterpillar 3126-B</span>
+              </h4>
+              <p id="sfx_5MKF_cat_desc_3" class="text-gray-600 mb-4 text-sm">Motor clássico da Caterpillar, ainda muito presente no mercado. Unidade robusta com características específicas de reparo.</p>
+              <ul id="sfx_5MKF_cat_features_3" class="space-y-2">
+                <div id="sfx_5MKF_cat_feature_3_1" class="flex items-center text-sm text-gray-600">
+                  <i id="i-sfx-i2zgpsfs2" class="fas fa-check text-yellow-500 mr-2"></i>
+                  <span id="span-sfx-chh1nnwwf">Robustez comprovada</span>
+                </div>
+                <div id="sfx_5MKF_cat_feature_3_2" class="flex items-center text-sm text-gray-600">
+                  <i id="i-sfx-t45m62iv6" class="fas fa-check text-yellow-500 mr-2"></i>
+                  <span id="span-sfx-6dbi32vkl">Alta demanda</span>
+                </div>
+                <div id="sfx_5MKF_cat_feature_3_3" class="flex items-center text-sm text-gray-600">
+                  <i id="i-sfx-adh0kvwso" class="fas fa-check text-yellow-500 mr-2"></i>
+                  <span id="span-sfx-3b0o72g1g">Técnicas tradicionais</span>
+                </div>
+              </ul>
+              <div id="sfx_5MKF_cat_stats_3" class="mt-4 pt-4 border-t border-gray-200">
+                <div id="sfx_5MKF_cat_stat_grid_3" class="grid grid-cols-2 gap-4 text-center">
+                  <div id="sfx_5MKF_cat_stat_3_1">
+                    <div id="sfx_5MKF_cat_stat_number_3_1" class="text-lg font-bold text-yellow-600">
+                      <span id="text-sfx-4ldmds4di">6h</span>
+                    </div>
+                    <div id="sfx_5MKF_cat_stat_label_3_1" class="text-xs text-gray-500">
+                      <span id="text-sfx-0mripiven">Conteúdo</span>
+                    </div>
+                  </div>
+                  <div id="sfx_5MKF_cat_stat_3_2">
+                    <div id="sfx_5MKF_cat_stat_number_3_2" class="text-lg font-bold text-yellow-600">
+                      <span id="text-sfx-wqk8hiuao">R$ 2.2k</span>
+                    </div>
+                    <div id="sfx_5MKF_cat_stat_label_3_2" class="text-xs text-gray-500">
+                      <span id="text-sfx-2nhydccgo">Valor Médio</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div id="sfx_5MKF_cat_summary" class="text-center bg-gradient-to-r from-yellow-50 to-amber-50 rounded-2xl p-8 border border-yellow-200">
+          <h3 id="sfx_5MKF_cat_summary_title" class="text-2xl md:text-3xl font-bold text-gray-900 mb-4">
+            <span id="text-sfx-dfjdueyyg">Domine a</span>
+            <span id="span-sfx-ql0o59v7c" class="text-yellow-600">&nbsp;Linha CAT Completa</span>
+          </h3>
+          <p id="sfx_5MKF_cat_summary_desc" class="text-gray-700 mb-8 max-w-3xl mx-auto text-lg">Torne-se especialista em unidades injetoras Caterpillar e atenda um mercado industrial de alto valor</p>
+          <div id="sfx_5MKF_cat_summary_stats" class="grid grid-cols-1 md:grid-cols-4 gap-6 mb-8">
+            <div id="sfx_5MKF_cat_summary_stat_1" class="text-center">
+              <div id="sfx_5MKF_cat_summary_number_1" class="text-3xl font-bold text-yellow-600">
+                <span id="text-sfx-gikb805w7">19+</span>
+              </div>
+              <div id="sfx_5MKF_cat_summary_label_1" class="text-gray-600 text-sm">
+                <span id="text-sfx-awnfc9rf7">Horas de Conteúdo</span>
+              </div>
+            </div>
+            <div id="sfx_5MKF_cat_summary_stat_2" class="text-center">
+              <div id="sfx_5MKF_cat_summary_number_2" class="text-3xl font-bold text-yellow-600">
+                <span id="text-sfx-5147e112z">3</span>
+              </div>
+              <div id="sfx_5MKF_cat_summary_label_2" class="text-gray-600 text-sm">
+                <span id="text-sfx-6dknbfc0l">Motores CAT</span>
+              </div>
+            </div>
+            <div id="sfx_5MKF_cat_summary_stat_3" class="text-center">
+              <div id="sfx_5MKF_cat_summary_number_3" class="text-3xl font-bold text-yellow-600">
+                <span id="text-sfx-h8cessusu">100%</span>
+              </div>
+              <div id="sfx_5MKF_cat_summary_label_3" class="text-gray-600 text-sm">
+                <span id="text-sfx-4xtqmdzdu">Aulas Práticas</span>
+              </div>
+            </div>
+            <div id="sfx_5MKF_cat_summary_stat_4" class="text-center">
+              <div id="sfx_5MKF_cat_summary_number_4" class="text-3xl font-bold text-yellow-600">
+                <span id="text-sfx-0dk1xmuxf">95%</span>
+              </div>
+              <div id="sfx_5MKF_cat_summary_label_4" class="text-gray-600 text-sm">
+                <span id="text-sfx-lcu2hmhx6">Margem de Lucro</span>
+              </div>
+            </div>
+          </div>
+          <p id="sfx_5MKF_cta_note" class="text-gray-600 text-sm mt-4">
+            <i id="i-sfx-qyl6ox8su" class="fas fa-shield-alt text-green-500 mr-1"></i>
+            <span id="text-sfx-t72dzmkd8">Garantia de 7 dias • Acesso vitalício • Material DIdático</span>
+          </p>
         </div>
       </div>
-      <div class="card-unidade">
-        <div class="foto"><img src="assets/scania-ui.webp" alt="Scania UI"></div>
-        <div class="corpo">
-          <div class="marca">SCANIA</div>
-          <h4>Scania UI</h4>
-          <p>Unidade robusta, conhecida pela durabilidade e performance.</p>
+      
+    </section>
+    
+
+    <section id="sfx_3NO1_prova_social" class="bg-gray-800 py-20 px-4">
+      
+      <div id="sfx_3NO1_container" class="max-w-7xl mx-auto">
+        <div id="sfx_3NO1_header" class="text-center mb-16">
+          <div id="sfx_3NO1_badge" class="inline-flex items-center px-6 py-3 bg-yellow-400 text-black rounded-full text-sm font-bold mb-8">
+            <i id="i-sfx-xrskagy3y" class="fas fa-certificate mr-2"></i>
+            <span id="text-sfx-3bwb22p67">COMPROVAÇÃO REAL</span>
+          </div>
+          <h2 id="sfx_3NO1_main_title" class="text-4xl md:text-5xl lg:text-6xl font-bold text-white mb-6">
+            <span id="text-sfx-j93lf2kv3">Por que este curso é</span>
+            <span id="span-sfx-xl3cvgep2" class="text-yellow-400">para você?</span>
+          </h2>
+          <p id="sfx_3NO1_subtitle" class="text-xl md:text-2xl text-gray-300 max-w-4xl mx-auto leading-relaxed">Descubra os 3 pilares que fazem deste o investimento mais inteligente para sua carreira profissional</p>
+          <div id="sfx_3NO1_stats_highlight" class="w-32 h-1 mx-auto mt-8"></div>
+        </div>
+        <div id="sfx_3NO1_cards_container" class="space-y-8">
+          <div id="sfx_3NO1_social_card_1" class="bg-gray-700 rounded-2xl p-8 md:p-10 shadow-xl hover:shadow-2xl transition-all duration-400 border border-gray-600">
+            <div id="sfx_3NO1_card_content_1" class="flex flex-col md:flex-row items-center md:items-start space-y-6 md:space-y-0 md:space-x-8">
+              <div id="sfx_3NO1_icon_container_1" class="flex-shrink-0">
+                <div id="sfx_3NO1_social_icon_1" class="w-20 h-20 bg-yellow-400 rounded-2xl flex items-center justify-center">
+                  <i id="i-sfx-opc4lv7vw" class="fas fa-chart-line text-black text-3xl"></i>
+                </div>
+              </div>
+              <div id="sfx_3NO1_content_section_1" class="flex-1 text-center md:text-left">
+                <h3 id="sfx_3NO1_social_title_1" class="text-2xl md:text-3xl font-bold text-white mb-4">
+                  <span id="text-sfx-of5dy6shl">Alta Demanda no Mercado</span>
+                </h3>
+                <p id="sfx_3NO1_social_description_1" class="text-lg text-gray-300 leading-relaxed mb-6">O mercado de reparação de unidades injetoras está em constante crescimento. Com a idade da frota brasileira e a necessidade de manutenção especializada, profissionais qualificados são extremamente valorizados e bem remunerados.</p>
+                <div id="sfx_3NO1_stats_grid_1" class="grid grid-cols-1 md:grid-cols-3 gap-4">
+                  <div id="sfx_3NO1_stat_1_1" class="text-center md:text-left">
+                    <div id="sfx_3NO1_stat_number_1_1" class="text-2xl font-bold text-yellow-400">
+                      <span id="text-sfx-81ug7essl">85%</span>
+                    </div>
+                    <div id="sfx_3NO1_stat_label_1_1" class="text-gray-400 text-sm">
+                      <span id="text-sfx-ujzte4wcl">Crescimento Anual</span>
+                    </div>
+                  </div>
+                  <div id="sfx_3NO1_stat_1_2" class="text-center md:text-left">
+                    <div id="sfx_3NO1_stat_number_1_2" class="text-2xl font-bold text-yellow-400">
+                      <span id="text-sfx-78vbi7nyp">R$ 180k</span>
+                    </div>
+                    <div id="sfx_3NO1_stat_label_1_2" class="text-gray-400 text-sm">
+                      <span id="text-sfx-qmthgwqlu">Faturamento Médio</span>
+                    </div>
+                  </div>
+                  <div id="sfx_3NO1_stat_1_3" class="text-center md:text-left">
+                    <div id="sfx_3NO1_stat_number_1_3" class="text-2xl font-bold text-yellow-400">
+                      <span id="text-sfx-fsh6gdhkp">24/7</span>
+                    </div>
+                    <div id="sfx_3NO1_stat_label_1_3" class="text-gray-400 text-sm">
+                      <span id="text-sfx-neaf2c2rn">Demanda Constante</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div id="sfx_3NO1_trust_container_1" class="flex-shrink-0">
+                <div id="sfx_3NO1_trust_indicator_1" class="text-center">
+                  <i id="i-sfx-n1mc6megf" class="fas fa-check-circle text-green-400 text-4xl mb-2"></i>
+                  <div id="sfx_3NO1_trust_text_1" class="text-gray-300 text-sm">
+                    <span id="text-sfx-fqmqckf5m">Mercado</span>
+                    <span id="text-sfx-szk9hgctp">Comprovado</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div id="sfx_3NO1_social_card_2" class="bg-gray-700 rounded-2xl p-8 md:p-10 shadow-xl hover:shadow-2xl transition-all duration-400 border border-gray-600">
+            <div id="sfx_3NO1_card_content_2" class="flex flex-col md:flex-row items-center md:items-start space-y-6 md:space-y-0 md:space-x-8">
+              <div id="sfx_3NO1_icon_container_2" class="flex-shrink-0">
+                <div id="sfx_3NO1_social_icon_2" class="w-20 h-20 bg-yellow-400 rounded-2xl flex items-center justify-center">
+                  <i id="i-sfx-4rzzpf4k2" class="fas fa-trophy text-black text-3xl"></i>
+                </div>
+              </div>
+              <div id="sfx_3NO1_content_section_2" class="flex-1 text-center md:text-left">
+                <h3 id="sfx_3NO1_social_title_2" class="text-2xl md:text-3xl font-bold text-white mb-4">
+                  <span id="text-sfx-uta5qclou">Resultados Comprovados</span>
+                </h3>
+                <p id="sfx_3NO1_social_description_2" class="text-lg text-gray-300 leading-relaxed mb-6">Mais de 500 profissionais já transformaram suas carreiras com nosso método. Nossos alunos relatam aumentos significativos no faturamento e reconhecimento como especialistas em suas regiões.</p>
+                <div id="sfx_3NO1_stories_grid_2" class="grid grid-cols-1 md:grid-cols-3 gap-4">
+                  <div id="sfx_3NO1_story_2_1" class="text-center md:text-left">
+                    <div id="sfx_3NO1_story_number_2_1" class="text-2xl font-bold text-yellow-400">
+                      <span id="text-sfx-2b7wj3pkw">500+</span>
+                    </div>
+                    <div id="sfx_3NO1_story_label_2_1" class="text-gray-400 text-sm">
+                      <span id="text-sfx-3tdrfug6v">Alunos Formados</span>
+                    </div>
+                  </div>
+                  <div id="sfx_3NO1_story_2_2" class="text-center md:text-left">
+                    <div id="sfx_3NO1_story_number_2_2" class="text-2xl font-bold text-yellow-400">
+                      <span id="text-sfx-xr5t2w5ji">98%</span>
+                    </div>
+                    <div id="sfx_3NO1_story_label_2_2" class="text-gray-400 text-sm">
+                      <span id="text-sfx-r4g2as7bh">Taxa de Sucesso</span>
+                    </div>
+                  </div>
+                  <div id="sfx_3NO1_story_2_3" class="text-center md:text-left">
+                    <div id="sfx_3NO1_story_number_2_3" class="text-2xl font-bold text-yellow-400">
+                      <span id="text-sfx-uv1jj2v5o">300%</span>
+                    </div>
+                    <div id="sfx_3NO1_story_label_2_3" class="text-gray-400 text-sm">
+                      <span id="text-sfx-zdd9000kx">Aumento Médio</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div id="sfx_3NO1_trust_container_2" class="flex-shrink-0">
+                <div id="sfx_3NO1_trust_indicator_2" class="text-center">
+                  <i id="i-sfx-iixjqr7c7" class="fas fa-star text-yellow-400 text-4xl mb-2"></i>
+                  <div id="sfx_3NO1_trust_text_2" class="text-gray-300 text-sm">
+                    <span id="text-sfx-p3eupx5rh">Excelência</span>
+                    <span id="text-sfx-kqdmkj049">Comprovada</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div id="sfx_3NO1_social_card_3" class="bg-gray-700 rounded-2xl p-8 md:p-10 shadow-xl hover:shadow-2xl transition-all duration-400 border border-gray-600">
+            <div id="sfx_3NO1_card_content_3" class="flex flex-col md:flex-row items-center md:items-start space-y-6 md:space-y-0 md:space-x-8">
+              <div id="sfx_3NO1_icon_container_3" class="flex-shrink-0">
+                <div id="sfx_3NO1_social_icon_3" class="w-20 h-20 bg-yellow-400 rounded-2xl flex items-center justify-center">
+                  <i id="i-sfx-fw1l6otsw" class="fas fa-shield-alt text-black text-3xl"></i>
+                </div>
+              </div>
+              <div id="sfx_3NO1_content_section_3" class="flex-1 text-center md:text-left">
+                <h3 id="sfx_3NO1_social_title_3" class="text-2xl md:text-3xl font-bold text-white mb-4">
+                  <span id="text-sfx-ewsh74ps0">Garantia de 7 Dias</span>
+                </h3>
+                <p id="sfx_3NO1_social_description_3" class="text-lg text-gray-300 leading-relaxed mb-6">Temos tanta confiança no nosso método que oferecemos garantia incondicional de 7 dias. Se por qualquer motivo o curso não atender às suas expectativas, devolvemos 100% do seu investimento, sem perguntas.</p>
+                <div id="sfx_3NO1_guarantee_grid_3" class="grid grid-cols-1 md:grid-cols-3 gap-4">
+                  <div id="sfx_3NO1_guarantee_3_1" class="text-center md:text-left">
+                    <div id="sfx_3NO1_guarantee_icon_3_1" class="text-2xl font-bold text-green-400">
+                      <span id="text-sfx-naztq91mp">100%</span>
+                    </div>
+                    <div id="sfx_3NO1_guarantee_label_3_1" class="text-gray-400 text-sm">
+                      <span id="text-sfx-mlek8l5nv">Dinheiro de Volta</span>
+                    </div>
+                  </div>
+                  <div id="sfx_3NO1_guarantee_3_2" class="text-center md:text-left">
+                    <div id="sfx_3NO1_guarantee_icon_3_2" class="text-2xl font-bold text-green-400">
+                      <span id="text-sfx-eer3mzkdu">7</span>
+                    </div>
+                    <div id="sfx_3NO1_guarantee_label_3_2" class="text-gray-400 text-sm">
+                      <span id="text-sfx-egkq6hhgw">Dias de Garantia</span>
+                    </div>
+                  </div>
+                  <div id="sfx_3NO1_guarantee_3_3" class="text-center md:text-left">
+                    <div id="sfx_3NO1_guarantee_icon_3_3" class="text-2xl font-bold text-green-400">
+                      <span id="text-sfx-d1myr6ohr">0</span>
+                    </div>
+                    <div id="sfx_3NO1_guarantee_label_3_3" class="text-gray-400 text-sm">
+                      <span id="text-sfx-vxvffw54t">Risco para Você</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div id="sfx_3NO1_trust_container_3" class="flex-shrink-0">
+                <div id="sfx_3NO1_trust_indicator_3" class="text-center">
+                  <i id="i-sfx-qfjuemyvj" class="fas fa-handshake text-blue-400 text-4xl mb-2"></i>
+                  <div id="sfx_3NO1_trust_text_3" class="text-gray-300 text-sm">
+                    <span id="text-sfx-vhu1mlas3">Confiança</span>
+                    <span id="text-sfx-9rvwk2k87">Total</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div id="sfx_3NO1_bottom_cta" class="text-center mt-16 bg-gradient-to-r from-gray-700 to-gray-600 rounded-2xl p-8">
+          <h3 id="sfx_3NO1_cta_title" class="text-2xl md:text-3xl font-bold text-white mb-4">
+            <span id="text-sfx-209r2f1bd">Pronto para</span>
+            <span id="span-sfx-v1gqke4fj" class="text-yellow-400">Transformar sua Carreira?</span>
+          </h3>
+          <p id="sfx_3NO1_cta_description" class="text-lg text-gray-300 mb-8 max-w-3xl mx-auto">Junte-se aos profissionais que já descobriram o segredo para multiplicar seus lucros no mercado de unidades injetoras</p>
+          <div id="sfx_3NO1_final_stats" class="flex justify-center items-center space-x-8 mb-8">
+            <div id="sfx_3NO1_final_stat_1" class="text-center">
+              <div id="sfx_3NO1_final_number_1" class="text-3xl font-bold text-yellow-400">
+                <span id="text-sfx-o60abhfwv">500+</span>
+              </div>
+              <div id="sfx_3NO1_final_label_1" class="text-gray-400 text-sm">
+                <span id="text-sfx-d3016yvol">Profissionais</span>
+              </div>
+            </div>
+            <div id="sfx_3NO1_separator_1" class="w-px h-12 bg-gray-500"></div>
+            <div id="sfx_3NO1_final_stat_2" class="text-center">
+              <div id="sfx_3NO1_final_number_2" class="text-3xl font-bold text-yellow-400">
+                <span id="text-sfx-d5ijo06n6">98%</span>
+              </div>
+              <div id="sfx_3NO1_final_label_2" class="text-gray-400 text-sm">
+                <span id="text-sfx-zbniysod5">Satisfação</span>
+              </div>
+            </div>
+            <div id="sfx_3NO1_separator_2" class="w-px h-12 bg-gray-500"></div>
+            <div id="sfx_3NO1_final_stat_3" class="text-center">
+              <div id="sfx_3NO1_final_number_3" class="text-3xl font-bold text-yellow-400">
+                <span id="text-sfx-1806idmnt">7</span>
+              </div>
+              <div id="sfx_3NO1_final_label_3" class="text-gray-400 text-sm">
+                <span id="text-sfx-dci9wp8dn">Dias Garantia</span>
+              </div>
+            </div>
+          </div>
+          <button id="sfx_3NO1_cta_button" class="bg-yellow-400 hover:bg-yellow-500 text-black font-bold py-4 px-8 rounded-xl text-lg transition-all duration-300 transform hover:scale-105 hover:shadow-lg" type="scroll" data-type="scroll" target="_self" actionValue="sfx_Y1M9_precos">
+            <i id="i-sfx-s6whwpdht" class="fas fa-rocket mr-2"></i>
+            <span id="text-sfx-2949qseuu">QUERO GARANTIR MINHA VAGA AGORA</span>
+          </button>
+          <p id="sfx_3NO1_cta_note" class="text-gray-400 text-sm mt-4">
+            <i id="i-sfx-964iz2b5n" class="fas fa-lock text-green-400 mr-1"></i>
+            <span id="text-sfx-ok238frez">Compra 100% segura • Acesso imediato • Suporte completo</span>
+          </p>
         </div>
       </div>
-      <div class="card-unidade">
-        <div class="foto"><img src="assets/iveco-ui.webp" alt="Iveco UI"></div>
-        <div class="corpo">
-          <div class="marca">IVECO</div>
-          <h4>Iveco UI</h4>
-          <p>Tecnologia europeia, com características próprias de reparo.</p>
+      
+    </section>
+    
+
+    <section id="sfx_Y1M9_precos" class="bg-white py-20 px-4">
+      
+      <div id="sfx_Y1M9_container" class="max-w-7xl mx-auto">
+        <div id="sfx_Y1M9_header" class="text-center mb-16">
+          <div id="sfx_Y1M9_badge" class="inline-flex items-center px-6 py-3 bg-yellow-400 text-black rounded-full text-sm font-bold mb-8">
+            <i id="i-sfx-ibnfmebl3" class="fas fa-fire mr-2"></i>
+            <span id="text-sfx-tgie7f0aw">OFERTA ESPECIAL</span>
+          </div>
+          <h2 id="sfx_Y1M9_main_title" class="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 mb-6">
+            <span id="text-sfx-z10ws3xyu">Escolha Seu</span>
+            <span id="span-sfx-3t2y74g62" class="text-yellow-500">&nbsp;Plano de Sucesso</span>
+          </h2>
+          <p id="sfx_Y1M9_subtitle" class="text-xl md:text-2xl text-gray-700 max-w-4xl mx-auto leading-relaxed mb-12">Invista no seu futuro profissional e multiplique seus lucros com as técnicas mais avançadas de reparação de unidades injetoras</p>
+        </div>
+        <div id="sfx_Y1M9_cards_grid" class="grid grid-cols-1 lg:grid-cols-3 gap-8 mb-16">
+          <div id="sfx_Y1M9_price_card_1" class="bg-white rounded-2xl p-8 shadow-lg hover:shadow-2xl transition-all duration-400 border-2 border-gray-200 relative">
+            <div id="sfx_Y1M9_card_header_1" class="text-center mb-8">
+              <div id="sfx_Y1M9_plan_badge_1" class="inline-flex items-center px-4 py-2 bg-blue-100 text-blue-800 rounded-full text-sm font-semibold mb-4">
+                <i id="i-sfx-x2mk8jj6i" class="fas fa-truck mr-2"></i>
+                <span id="text-sfx-wzrky9rsr">LINHA RODOVIÁRIA</span>
+              </div>
+              <h3 id="sfx_Y1M9_plan_title_1" class="text-2xl font-bold text-gray-900 mb-4">
+                <span id="text-sfx-dvxqaw5fc">Curso Linha Rodoviária</span>
+              </h3>
+              <span id="text-sfx-ipvd0jg9p">R$ 3.987</span>
+              <div id="sfx_Y1M9_price_container_1" class="mb-6">
+                <div id="sfx_Y1M9_price_value_1" class="text-5xl font-bold text-yellow-600 mb-2">
+                  <span id="text-sfx-hlg972ddo">R$ 1.997</span>
+                </div>
+                <div id="sfx_Y1M9_price_note_1" class="text-gray-600 text-sm">
+                  <span id="text-sfx-vonjj1g4e">ou 12x de R$ 218,88</span>
+                </div>
+              </div>
+              <p id="sfx_Y1M9_plan_desc_1" class="text-gray-600 text-sm">Domine as 6 principais unidades injetoras do mercado rodoviário brasileiro</p>
+            </div>
+            <div id="sfx_Y1M9_benefits_1" class="space-y-3 mb-8">
+              <div id="sfx_Y1M9_benefit_1_1" class="flex items-center text-sm text-gray-700">
+                <i id="i-sfx-qfcrd2ru2" class="fas fa-check text-green-500 mr-3"></i>
+                <span id="span-sfx-zmju2urd8">6 Unidades Rodoviárias (Volvo, Mercedes, Scania, Iveco)</span>
+              </div>
+              <div id="sfx_Y1M9_benefit_1_2" class="flex items-center text-sm text-gray-700">
+                <i id="i-sfx-cva1ny2vh" class="fas fa-check text-green-500 mr-3"></i>
+                <span id="span-sfx-loeacqwe0">20+ horas de aulas práticas</span>
+              </div>
+              <div id="sfx_Y1M9_benefit_1_3" class="flex items-center text-sm text-gray-700">
+                <i id="i-sfx-5h8gui6ci" class="fas fa-check text-green-500 mr-3"></i>
+                <span id="span-sfx-w2q8ubjoe">Certificado reconhecido</span>
+              </div>
+              <div id="sfx_Y1M9_benefit_1_4" class="flex items-center text-sm text-gray-700">
+                <i id="i-sfx-o0x1xwtwo" class="fas fa-check text-green-500 mr-3"></i>
+                <span id="span-sfx-rj77x3d42">Material didático completo</span>
+              </div>
+              <div id="sfx_Y1M9_benefit_1_6" class="flex items-center text-sm text-gray-700">
+                <i id="i-sfx-0ge58tgaz" class="fas fa-check text-green-500 mr-3"></i>
+                <span id="span-sfx-xrdev2sd3">Acesso vitalício</span>
+              </div>
+              <div id="sfx_Y1M9_benefit_1_7" class="flex items-center text-sm text-gray-700">
+                <i id="i-sfx-pzn0vyfmq" class="fas fa-check text-green-500 mr-3"></i>
+                <span id="span-sfx-mts8r1ls3">Garantia de 7 dias</span>
+              </div>
+            </div>
+            <button id="sfx_Y1M9_cta_button_1" class="w-full bg-yellow-400 hover:bg-yellow-500 text-black font-bold py-4 px-6 rounded-xl text-lg transition-all duration-300 transform hover:scale-105" type="link" data-type="link" target="_self" href="https://pay.hotmart.com/Y92127308D?off=0a5ictkg&checkoutMode=10" actionValue="https://pay.hotmart.com/Y92127308D?off=0a5ictkg&checkoutMode=10">
+              <i id="i-sfx-xa5k7r4x5" class="fas fa-shopping-cart mr-2"></i>
+              <span id="text-sfx-75z8xp2lk">GARANTIR ACESSO</span>
+            </button>
+          </div>
+          <div id="sfx_Y1M9_combo_card" class="bg-white rounded-2xl p-8 shadow-2xl hover:shadow-3xl transition-all duration-400 relative">
+            <div id="sfx_Y1M9_mega_badge" class="absolute -top-4 -right-4 bg-red-500 text-white px-4 py-2 rounded-full text-sm font-bold transform rotate-12">
+              <span id="text-sfx-t8880cosv">MEGA DESCONTO</span>
+            </div>
+            <div id="sfx_Y1M9_popular_badge" class="absolute -top-3 left-1/2 transform -translate-x-1/2 bg-yellow-400 text-black px-6 py-2 rounded-full text-sm font-bold">
+              <span id="text-sfx-j0btii7zp">MAIS POPULAR</span>
+            </div>
+            <div id="sfx_Y1M9_card_header_2" class="text-center mb-8 mt-4">
+              <div id="sfx_Y1M9_plan_badge_2" class="inline-flex items-center px-4 py-2 bg-yellow-100 text-yellow-800 rounded-full text-sm font-semibold mb-4">
+                <i id="i-sfx-jnrb8ro17" class="fas fa-crown mr-2"></i>
+                <span id="text-sfx-l1vekr62l">COMBO COMPLETO</span>
+              </div>
+              <h3 id="sfx_Y1M9_plan_title_2" class="text-2xl font-bold text-gray-900 mb-4">
+                <span id="text-sfx-3hqicqd8x">Linha Rodoviária + CAT</span>
+              </h3>
+              <div id="sfx_Y1M9_price_container_2" class="mb-6">
+                <div id="sfx_Y1M9_old_price_2" class="text-2xl text-gray-500 line-through mb-1">
+                  <span id="sAcQulXwYf">R$ 9.987</span>
+                </div>
+                <div id="sfx_Y1M9_price_value_2" class="text-5xl font-bold text-yellow-600 mb-2">
+                  <span id="text-sfx-7t5z4tt2e">R$ 4.487</span>
+                </div>
+                <div id="sfx_Y1M9_price_note_2" class="text-gray-600 text-sm">
+                  <span id="text-sfx-w1wr6wnnq">ou 12x de R$ 491,79</span>
+                </div>
+                <div id="sfx_Y1M9_savings_2" class="text-green-600 font-semibold text-sm mt-2">
+                  <span id="text-sfx-figst728l">Economia de R$ 497,00</span>
+                </div>
+              </div>
+              <p id="sfx_Y1M9_plan_desc_2" class="text-gray-600 text-sm">Acesso completo a todas as unidades rodoviárias e industriais CAT</p>
+            </div>
+            <div id="sfx_Y1M9_benefits_2" class="space-y-3 mb-8">
+              <div id="sfx_Y1M9_benefit_2_1" class="flex items-center text-sm text-gray-700">
+                <i id="i-sfx-yxici3cbd" class="fas fa-check text-green-500 mr-3"></i>
+                <span id="span-sfx-fuxb4a1q4">TUDO da Linha Rodoviária (6 unidades)</span>
+              </div>
+              <div id="sfx_Y1M9_benefit_2_2" class="flex items-center text-sm text-gray-700">
+                <i id="i-sfx-xx660jeka" class="fas fa-check text-green-500 mr-3"></i>
+                <span id="span-sfx-pjsxue6k4">TUDO da Linha CAT (3 motores)</span>
+              </div>
+              <div id="sfx_Y1M9_benefit_2_3" class="flex items-center text-sm text-gray-700">
+                <i id="i-sfx-pei4g0w7h" class="fas fa-check text-green-500 mr-3"></i>
+                <span id="span-sfx-8pekhrlm9">40+ horas de conteúdo prático</span>
+              </div>
+              <div id="sfx_Y1M9_benefit_2_4" class="flex items-center text-sm text-gray-700">
+                <i id="i-sfx-nj3wyv5d7" class="fas fa-check text-green-500 mr-3"></i>
+                <span id="span-sfx-r97pizgk5">2 Certificados profissionais</span>
+              </div>
+              <div id="sfx_Y1M9_benefit_2_5" class="flex items-center text-sm text-gray-700">
+                <i id="i-sfx-2lrzy88oq" class="fas fa-check text-green-500 mr-3"></i>
+                <span id="span-sfx-75o0nxy29">Material didático COMPLETO</span>
+              </div>
+              <div id="sfx_Y1M9_benefit_2_6" class="flex items-center text-sm text-gray-700">
+                <i id="i-sfx-eqj9bxha9" class="fas fa-check text-green-500 mr-3"></i>
+                <span id="span-sfx-i9rcqs7xq">Grupo VIP - Alunos</span>
+              </div>
+              <div id="sfx_Y1M9_benefit_2_7" class="flex items-center text-sm text-gray-700">
+                <i id="i-sfx-qqe0u03bl" class="fas fa-check text-green-500 mr-3"></i>
+                <span id="span-sfx-2ahcsgkyt">Acesso vitalício a TUDO</span>
+              </div>
+              <div id="sfx_Y1M9_benefit_2_8" class="flex items-center text-sm text-gray-700">
+                <i id="i-sfx-qy9qesjsy" class="fas fa-crown text-yellow-500 mr-3"></i>
+                <span id="span-sfx-mwtcccg7w">BÔNUS: Grupo VIP no WhatsApp</span>
+              </div>
+            </div>
+            <button id="sfx_Y1M9_cta_button_2" class="w-full bg-yellow-400 hover:bg-yellow-500 text-black font-bold py-4 px-6 rounded-xl text-lg transition-all duration-300 transform hover:scale-105" type="link" data-type="link" target="_self" href="https://pay.hotmart.com/N102139419H?off=npz4xz8x&checkoutMode=10" actionValue="https://pay.hotmart.com/N102139419H?off=npz4xz8x&checkoutMode=10">
+              <i id="i-sfx-wkob8gaaw" class="fas fa-rocket mr-2"></i>
+              <span id="text-sfx-hcbbc52iz">QUERO O COMBO COMPLETO</span>
+            </button>
+          </div>
+          <div id="sfx_Y1M9_price_card_3" class="bg-white rounded-2xl p-8 shadow-lg hover:shadow-2xl transition-all duration-400 border-2 border-gray-200 relative">
+            <div id="sfx_Y1M9_card_header_3" class="text-center mb-8">
+              <div id="sfx_Y1M9_plan_badge_3" class="inline-flex items-center px-4 py-2 bg-orange-100 text-orange-800 rounded-full text-sm font-semibold mb-4">
+                <i id="i-sfx-knc9s6ld6" class="fas fa-industry mr-2"></i>
+                <span id="text-sfx-d61e5ijoc">LINHA CAT</span>
+              </div>
+              <h3 id="sfx_Y1M9_plan_title_3" class="text-2xl font-bold text-gray-900 mb-4">
+                <span id="text-sfx-3hgh87x8i">Curso Linha CAT</span>
+              </h3>
+              <span id="O-1V-E5Cm9">R$ 5.987</span>
+              <div id="sfx_Y1M9_price_container_3" class="mb-6">
+                <div id="sfx_Y1M9_price_value_3" class="text-5xl font-bold text-yellow-600 mb-2">
+                  <span id="text-sfx-2c9ffdogb">R$ 2.987</span>
+                </div>
+                <div id="sfx_Y1M9_price_note_3" class="text-gray-600 text-sm">
+                  <span id="text-sfx-0uupwj6xt">ou 12x de R$ 327,39</span>
+                </div>
+              </div>
+              <p id="sfx_Y1M9_plan_desc_3" class="text-gray-600 text-sm">Especialização em motores Caterpillar industriais de alto valor</p>
+            </div>
+            <div id="sfx_Y1M9_benefits_3" class="space-y-3 mb-8">
+              <div id="sfx_Y1M9_benefit_3_1" class="flex items-center text-sm text-gray-700">
+                <i id="i-sfx-uqcg9xmvz" class="fas fa-check text-green-500 mr-3"></i>
+                <span id="span-sfx-p4l557xrv">3 Motores CAT (C7/C9, C15/C18, 3126-B)</span>
+              </div>
+              <div id="sfx_Y1M9_benefit_3_2" class="flex items-center text-sm text-gray-700">
+                <i id="i-sfx-i05u9olq5" class="fas fa-check text-green-500 mr-3"></i>
+                <span id="span-sfx-3usm228i7">19+ horas de aulas práticas</span>
+              </div>
+              <div id="sfx_Y1M9_benefit_3_3" class="flex items-center text-sm text-gray-700">
+                <i id="i-sfx-atr5x21nw" class="fas fa-check text-green-500 mr-3"></i>
+                <span id="span-sfx-dickp9xaf">Certificado reconhecido</span>
+              </div>
+              <div id="sfx_Y1M9_benefit_3_4" class="flex items-center text-sm text-gray-700">
+                <i id="i-sfx-psl8xfr9o" class="fas fa-check text-green-500 mr-3"></i>
+                <span id="span-sfx-uzlj11a25">Material didático completo</span>
+              </div>
+              <div id="sfx_Y1M9_benefit_3_6" class="flex items-center text-sm text-gray-700">
+                <i id="i-sfx-a3vhmawyd" class="fas fa-check text-green-500 mr-3"></i>
+                <span id="span-sfx-q2rhpndkd">Acesso vitalício</span>
+              </div>
+              <div id="sfx_Y1M9_benefit_3_7" class="flex items-center text-sm text-gray-700">
+                <i id="i-sfx-7j35yrr2x" class="fas fa-check text-green-500 mr-3"></i>
+                <span id="span-sfx-ac56o8wu3">Garantia de 7 dias</span>
+              </div>
+            </div>
+            <button id="sfx_Y1M9_cta_button_3" class="w-full bg-yellow-400 hover:bg-yellow-500 text-black font-bold py-4 px-6 rounded-xl text-lg transition-all duration-300 transform hover:scale-105" type="link" data-type="link" target="_self" href="https://pay.hotmart.com/I100845717V?off=2ol9vk59&checkoutMode=10" actionValue="https://pay.hotmart.com/I100845717V?off=2ol9vk59&checkoutMode=10">
+              <i id="i-sfx-kyd9hrj0n" class="fas fa-cogs mr-2"></i>
+              <span id="text-sfx-ehadmr5ha">ESPECIALIZAR EM CAT</span>
+            </button>
+          </div>
+        </div>
+        <div id="sfx_Y1M9_payment_options" class="max-w-4xl mx-auto rounded-2xl p-8 text-center">
+          <h3 id="sfx_Y1M9_payment_title" class="text-2xl font-bold text-gray-900 mb-6">
+            <i id="i-sfx-f8zfhuaur" class="fas fa-credit-card text-blue-500 mr-2"></i>
+            <span id="text-sfx-puj3dc4ee">Condições Especiais de Pagamento</span>
+          </h3>
+          <div id="sfx_Y1M9_payment_methods" class="grid grid-cols-1 md:grid-cols-3 gap-6">
+            <div id="sfx_Y1M9_payment_1" class="text-center">
+              <div id="sfx_Y1M9_payment_icon_1" class="w-16 h-16 bg-blue-500 rounded-full flex items-center justify-center mx-auto mb-4">
+                <i id="i-sfx-43crpj9po" class="fas fa-credit-card text-white text-2xl"></i>
+              </div>
+              <h4 id="sfx_Y1M9_payment_name_1" class="font-bold text-gray-900 mb-2">
+                <span id="text-sfx-zp4gcobdh">Cartão de Crédito</span>
+              </h4>
+              <p id="sfx_Y1M9_payment_desc_1" class="text-gray-600 text-sm">Parcele em até 12x (com taxas)</p>
+            </div>
+            <div id="sfx_Y1M9_payment_2" class="text-center">
+              <div id="sfx_Y1M9_payment_icon_2" class="w-16 h-16 bg-green-500 rounded-full flex items-center justify-center mx-auto mb-4">
+                <i id="i-sfx-rhcz75tr6" class="fas fa-mobile-alt text-white text-2xl"></i>
+              </div>
+              <h4 id="sfx_Y1M9_payment_name_2" class="font-bold text-gray-900 mb-2">
+                <span id="text-sfx-2avzg4tjv">PIX</span>
+              </h4>
+              <p id="sfx_Y1M9_payment_desc_2" class="text-gray-600 text-sm">Pagamento instantâneo e seguro</p>
+            </div>
+            <div id="sfx_Y1M9_payment_3" class="text-center">
+              <div id="sfx_Y1M9_payment_icon_3" class="w-16 h-16 bg-yellow-500 rounded-full flex items-center justify-center mx-auto mb-4">
+                <i id="i-sfx-vioijr8dh" class="fas fa-barcode text-white text-2xl"></i>
+              </div>
+              <h4 id="sfx_Y1M9_payment_name_3" class="font-bold text-gray-900 mb-2">
+                <span id="text-sfx-p5sy29b5i">Boleto</span>
+              </h4>
+              <p id="sfx_Y1M9_payment_desc_3" class="text-gray-600 text-sm">Vencimento em 3 dias úteis</p>
+            </div>
+          </div>
+          <div id="sfx_Y1M9_security_note" class="mt-8 flex items-center justify-center space-x-2 text-gray-600">
+            <i id="i-sfx-snwyv953e" class="fas fa-shield-alt text-green-500"></i>
+            <span id="span-sfx-gov572unj" class="text-sm">Compra 100% segura e protegida</span>
+          </div>
+        </div>
+        <div id="sfx_Y1M9_bottom_cta" class="text-center mt-16">
+          <p id="sfx_Y1M9_urgency_text" class="text-lg text-gray-700 mb-6">
+            <i id="i-sfx-ni263cndq" class="fas fa-clock text-red-500 mr-2"></i>
+            <span id="text-sfx-o69xlhpdd">Vagas limitadas para garantir qualidade do suporte personalizado</span>
+          </p>
+          <div id="sfx_Y1M9_guarantee_highlight" class="inline-flex items-center bg-green-50 border border-green-200 rounded-full px-6 py-3 text-green-800">
+            <i id="i-sfx-9ivvdsjxu" class="fas fa-shield-check mr-2"></i>
+            <span id="span-sfx-260rr410u" class="font-semibold">Garantia incondicional de 7 dias</span>
+          </div>
         </div>
       </div>
-    </div>
-    <div class="resumo-linha">
-      <h3>6 unidades diferentes + método completo</h3>
-      <p>Domine as principais unidades injetoras do mercado rodoviário brasileiro.</p>
-      <div class="resumo-stats">
-        <div class="stat"><div class="num">20+</div><div class="label">Horas de conteúdo</div></div>
-        <div class="stat"><div class="num">6</div><div class="label">Unidades diferentes</div></div>
-        <div class="stat"><div class="num">100%</div><div class="label">Aulas práticas</div></div>
-      </div>
-    </div>
-  </div>
-</section>
+      
+    </section>
+    
 
-<!-- LINHA CAT -->
-<section class="section-border-top" id="cat">
-  <div class="container">
-    <div class="grade-header">
-      <span class="tag-linha">Linha Caterpillar</span>
-      <h2 class="section-title">Domine a linha amarela</h2>
-      <p class="lead narrow">As unidades injetoras Caterpillar mais usadas em máquinas pesadas — reparos de alto valor.</p>
-    </div>
-    <div class="grid-unidades">
-      <div class="card-unidade">
-        <div class="foto"><img src="assets/cat-c7c9.webp" alt="Caterpillar C7/C9"></div>
-        <div class="corpo">
-          <div class="marca">CATERPILLAR</div>
-          <h4>Caterpillar C7/C9</h4>
-          <p>Motores amplamente usados em equipamentos CAT. Técnicas específicas para estas unidades versáteis.</p>
+    <section id="sfx_0WJW_whatsapp_banner" class="bg-green-500 py-16 px-4">
+      
+      <div id="sfx_0WJW_whatsapp_container" class="max-w-6xl mx-auto">
+        <div id="sfx_0WJW_whatsapp_content" class="flex flex-col lg:flex-row items-center justify-between space-y-8 lg:space-y-0 lg:space-x-12">
+          <div id="sfx_0WJW_whatsapp_text_section" class="flex-1 text-center lg:text-left">
+            <div id="sfx_0WJW_whatsapp_badge" class="inline-flex items-center px-4 py-2 bg-white bg-opacity-20 rounded-full text-white text-sm font-semibold mb-6">
+              <i id="i-sfx-i25651x5y" class="fas fa-headset mr-2"></i>
+              <span id="text-sfx-5ftugap98">SUPORTE ESPECIALIZADO</span>
+            </div>
+            <h2 id="sfx_0WJW_whatsapp_title" class="text-3xl md:text-4xl lg:text-5xl font-bold text-white mb-6">
+              <span id="text-sfx-cxfgefbpy">Ainda tem</span>
+              <span id="span-sfx-mlg7u8xa5" class="text-yellow-300">dúvidas?</span>
+            </h2>
+            <p id="sfx_0WJW_whatsapp_subtitle" class="text-xl md:text-2xl text-white opacity-90 mb-8 leading-relaxed">Nossa equipe especializada está pronta para esclarecer todas as suas questões sobre o curso e te ajudar a escolher o melhor plano.</p>
+            <div id="sfx_0WJW_whatsapp_features" class="space-y-4 mb-8">
+              <div id="sfx_0WJW_whatsapp_feature_1" class="flex items-center text-white">
+                <i id="i-sfx-qm006js6k" class="fas fa-check-circle text-yellow-300 mr-3 text-lg"></i>
+                <span id="span-sfx-4e17xraxv" class="text-lg">Tire suas dúvidas sobre o conteúdo</span>
+              </div>
+              <div id="sfx_0WJW_whatsapp_feature_2" class="flex items-center text-white">
+                <i id="i-sfx-vg9bipr96" class="fas fa-check-circle text-yellow-300 mr-3 text-lg"></i>
+                <span id="span-sfx-99m5ill5g" class="text-lg">Receba orientação personalizada</span>
+              </div>
+              <div id="sfx_0WJW_whatsapp_feature_3" class="flex items-center text-white">
+                <i id="i-sfx-qakdgqd3z" class="fas fa-check-circle text-yellow-300 mr-3 text-lg"></i>
+                <span id="span-sfx-olkkoamjv" class="text-lg">Suporte antes e depois da compra</span>
+              </div>
+              <div id="sfx_0WJW_whatsapp_feature_4" class="flex items-center text-white">
+                <i id="i-sfx-kmamgfksj" class="fas fa-check-circle text-yellow-300 mr-3 text-lg"></i>
+                <span id="span-sfx-kdymiv82m" class="text-lg">Resposta rápida em horário comercial</span>
+              </div>
+            </div>
+            <button id="sfx_0WJW_whatsapp_cta" class="inline-flex items-center bg-white text-green-600 font-bold py-4 px-8 rounded-xl text-lg hover:bg-gray-100 transition-all duration-300 group" type="link" data-type="link" target="_self" href="https://wa.me/554198253542" actionValue="https://wa.me/554198253542">
+              <i id="sfx_0WJW_whatsapp_icon" class="fab fa-whatsapp text-2xl mr-3 group-hover:scale-110 transition-transform duration-300"></i>
+              <span id="sfx_0WJW_whatsapp_cta_text">TIRAR DÚVIDAS NO WHATSAPP</span>
+              <i id="sfx_0WJW_whatsapp_arrow" class="fas fa-arrow-right ml-3 group-hover:translate-x-1 transition-transform duration-300"></i>
+            </button>
+            <div id="sfx_0WJW_whatsapp_trust" class="mt-6 flex items-center justify-center lg:justify-start space-x-6 text-white opacity-80">
+              <div id="sfx_0WJW_trust_1" class="flex items-center text-sm">
+                <i id="i-sfx-6vl94gtt7" class="fas fa-shield-alt mr-2"></i>
+                <span id="span-sfx-3m79d36w5">100% Seguro</span>
+              </div>
+              <div id="sfx_0WJW_trust_2" class="flex items-center text-sm">
+                <i id="i-sfx-pwhyr5598" class="fas fa-clock mr-2"></i>
+                <span id="span-sfx-su0d140gg">Resposta Rápida</span>
+              </div>
+              <div id="sfx_0WJW_trust_3" class="flex items-center text-sm">
+                <i id="i-sfx-dzzmietx0" class="fas fa-user-tie mr-2"></i>
+                <span id="span-sfx-64qa3y427">Especialistas</span>
+              </div>
+            </div>
+          </div>
+          <div id="sfx_0WJW_whatsapp_visual_section" class="flex-shrink-0">
+            <div id="sfx_0WJW_whatsapp_visual_container" class="relative">
+              <div id="sfx_0WJW_floating_icon" class="w-32 h-32 bg-white rounded-full flex items-center justify-center shadow-2xl mb-6 mx-auto">
+                <i id="i-sfx-j78xedl4z" class="fab fa-whatsapp text-green-500 text-6xl"></i>
+              </div>
+              <div id="sfx_0WJW_whatsapp_pulse" class="absolute inset-0 w-32 h-32 bg-white bg-opacity-30 rounded-full mx-auto"></div>
+              <div id="sfx_0WJW_chat_bubbles" class="space-y-4 max-w-xs mx-auto mt-8">
+                <div id="sfx_0WJW_chat_bubble_1" class="bg-white bg-opacity-20 backdrop-blur-sm rounded-2xl p-4 ml-8 animate-fadeInUp">
+                  <div id="sfx_0WJW_bubble_content_1" class="flex items-center text-white">
+                    <i id="i-sfx-6etosbfdr" class="fas fa-user-circle text-2xl mr-3"></i>
+                    <div id="div-sfx-pllkb8oem">
+                      <p id="p-sfx-03etdusr5" class="text-sm font-medium">Olá! Tenho dúvidas sobre o curso...</p>
+                      <span id="span-sfx-gexu1jpwr" class="text-xs opacity-70">Agora</span>
+                    </div>
+                  </div>
+                </div>
+                <div id="sfx_0WJW_chat_bubble_2" class="bg-yellow-300 bg-opacity-90 rounded-2xl p-4 mr-8 animate-fadeInUp animation-delay-200">
+                  <div id="sfx_0WJW_bubble_content_2" class="flex items-center text-gray-800">
+                    <i id="i-sfx-wzahd73js" class="fas fa-headset text-2xl mr-3"></i>
+                    <div id="div-sfx-9tenta5hs">
+                      <p id="p-sfx-tf1p7curg" class="text-sm font-medium">Olá! Estou aqui para ajudar!</p>
+                      <span id="span-sfx-kesfiw2vz" class="text-xs opacity-70">Agora</span>
+                    </div>
+                  </div>
+                </div>
+                <div id="sfx_0WJW_typing_indicator" class="bg-white bg-opacity-20 backdrop-blur-sm rounded-2xl p-4 ml-8 animate-fadeInUp animation-delay-400">
+                  <div id="sfx_0WJW_typing_content" class="flex items-center text-white">
+                    <i id="i-sfx-m2tpzk9d6" class="fas fa-user-tie text-2xl mr-3"></i>
+                    <div id="div-sfx-5t032jkni" class="flex items-center">
+                      <span id="span-sfx-5pgj0g99q" class="text-sm mr-3">Digitando</span>
+                      <div id="sfx_0WJW_typing_dots" class="flex space-x-1">
+                        <div id="div-sfx-d9mcvi9lq" class="w-2 h-2 bg-white rounded-full animate-bounce"></div>
+                        <div id="div-sfx-en1e1aaqc" class="w-2 h-2 bg-white rounded-full animate-bounce animation-delay-100"></div>
+                        <div id="div-sfx-e2ajt1wz9" class="w-2 h-2 bg-white rounded-full animate-bounce animation-delay-200"></div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div id="sfx_0WJW_whatsapp_stats" class="mt-16 grid grid-cols-1 md:grid-cols-4 gap-6 text-center">
+          <div id="sfx_0WJW_stat_1" class="bg-white bg-opacity-10 rounded-xl p-6 backdrop-blur-sm">
+            <div id="sfx_0WJW_stat_number_1" class="text-3xl font-bold text-white mb-2">
+              <span id="text-sfx-prk1zji44">&lt; 5min</span>
+            </div>
+            <div id="sfx_0WJW_stat_label_1" class="text-white opacity-80 text-sm">
+              <span id="text-sfx-qju2k8s23">Tempo de Resposta</span>
+            </div>
+          </div>
+          <div id="sfx_0WJW_stat_2" class="bg-white bg-opacity-10 rounded-xl p-6 backdrop-blur-sm">
+            <div id="sfx_0WJW_stat_number_2" class="text-3xl font-bold text-white mb-2">
+              <span id="text-sfx-zm4mt740m">24/7</span>
+            </div>
+            <div id="sfx_0WJW_stat_label_2" class="text-white opacity-80 text-sm">
+              <span id="text-sfx-h8isouqxm">Disponibilidade</span>
+            </div>
+          </div>
+          <div id="sfx_0WJW_stat_3" class="bg-white bg-opacity-10 rounded-xl p-6 backdrop-blur-sm">
+            <div id="sfx_0WJW_stat_number_3" class="text-3xl font-bold text-white mb-2">
+              <span id="text-sfx-8dm3l8ey1">100%</span>
+            </div>
+            <div id="sfx_0WJW_stat_label_3" class="text-white opacity-80 text-sm">
+              <span id="text-sfx-9t3klppa9">Dúvidas Resolvidas</span>
+            </div>
+          </div>
+          <div id="sfx_0WJW_stat_4" class="bg-white bg-opacity-10 rounded-xl p-6 backdrop-blur-sm">
+            <div id="sfx_0WJW_stat_number_4" class="text-3xl font-bold text-white mb-2">
+              <span id="text-sfx-97a7k51dl">500+</span>
+            </div>
+            <div id="sfx_0WJW_stat_label_4" class="text-white opacity-80 text-sm">
+              <span id="text-sfx-9zh8eub4s">Alunos Atendidos</span>
+            </div>
+          </div>
         </div>
       </div>
-      <div class="card-unidade">
-        <div class="foto"><img src="assets/cat-c15c18.webp" alt="Caterpillar C15/C18"></div>
-        <div class="corpo">
-          <div class="marca">CATERPILLAR</div>
-          <h4>Caterpillar C15/C18</h4>
-          <p>Motores de alta performance em equipamentos pesados — eletrônica avançada, exige conhecimento especializado.</p>
+      
+    </section>
+    
+
+    <section id="sfx_KVCR_garantia" class="bg-yellow-50 py-20 px-4">
+      
+      <div id="sfx_KVCR_container" class="max-w-6xl mx-auto">
+        <div id="sfx_KVCR_header" class="text-center mb-16">
+          <div id="sfx_KVCR_guarantee_badge" class="inline-flex items-center px-6 py-3 bg-green-500 text-white rounded-full text-sm font-bold mb-8">
+            <i id="i-sfx-idcwlch9a" class="fas fa-shield-check mr-2"></i>
+            <span id="text-sfx-71kggli1t">PROTEÇÃO TOTAL</span>
+          </div>
+          <div id="sfx_KVCR_shield_container" class="mb-8">
+            <div id="sfx_KVCR_shield_icon" class="w-32 h-32 mx-auto rounded-full flex items-center justify-center">
+              <i id="i-sfx-5f3hiyrrg" class="fas fa-shield-alt text-white text-6xl"></i>
+            </div>
+          </div>
+          <h2 id="sfx_KVCR_main_title" class="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 mb-6">
+            <span id="span-sfx-c2sx49eeo" class="text-green-600">Garantia</span>
+            <span id="text-sfx-rqe0hgcgn">de 7 Dias</span>
+          </h2>
+          <p id="sfx_KVCR_subtitle" class="text-xl md:text-2xl text-gray-800 max-w-4xl mx-auto leading-relaxed mb-12">Temos tanta confiança no nosso método que oferecemos <span>garantia incondicional</span>.
+            Se por qualquer motivo o curso não atender às suas expectativas, devolvemos
+            <span>100% do seu investimento</span>, sem perguntas.
+          </p>
+          <div id="sfx_KVCR_security_highlight" class="w-40 h-1 mx-auto"></div>
+        </div>
+        <div id="sfx_KVCR_features_grid" class="grid grid-cols-1 md:grid-cols-3 gap-8 mb-16">
+          <div id="sfx_KVCR_feature_card_1" class="bg-white rounded-2xl p-8 shadow-lg hover:shadow-xl transition-all duration-300">
+            <div id="sfx_KVCR_feature_icon_1" class="w-16 h-16 bg-green-100 rounded-full flex items-center justify-center mx-auto mb-6">
+              <i id="sfx_KVCR_checkmark_icon_1" class="fas fa-money-bill-wave text-green-600 text-2xl"></i>
+            </div>
+            <h3 id="sfx_KVCR_feature_title_1" class="text-xl font-bold text-gray-900 mb-4 text-center">
+              <span id="text-sfx-85bij6b04">100% Dinheiro de Volta</span>
+            </h3>
+            <p id="sfx_KVCR_feature_desc_1" class="text-gray-700 text-center leading-relaxed">Devolução integral do valor pago, sem questionamentos ou burocracias desnecessárias.</p>
+            <div id="sfx_KVCR_feature_highlight_1" class="mt-6 text-center">
+              <span id="sfx_KVCR_feature_value_1" class="text-3xl font-bold text-green-600">100%</span>
+              <div id="sfx_KVCR_feature_label_1" class="text-gray-600 text-sm">
+                <span id="text-sfx-nuupgqinc">Reembolso Garantido</span>
+              </div>
+            </div>
+          </div>
+          <div id="sfx_KVCR_feature_card_2" class="bg-white rounded-2xl p-8 shadow-lg hover:shadow-xl transition-all duration-300">
+            <div id="sfx_KVCR_feature_icon_2" class="w-16 h-16 bg-green-100 rounded-full flex items-center justify-center mx-auto mb-6">
+              <i id="sfx_KVCR_checkmark_icon_2" class="fas fa-calendar-check text-green-600 text-2xl"></i>
+            </div>
+            <h3 id="sfx_KVCR_feature_title_2" class="text-xl font-bold text-gray-900 mb-4 text-center">
+              <span id="text-sfx-qyt51ayvh">7 Dias Completos</span>
+            </h3>
+            <p id="sfx_KVCR_feature_desc_2" class="text-gray-700 text-center leading-relaxed">Tempo suficiente para avaliar todo o conteúdo e verificar a qualidade do material.</p>
+            <div id="sfx_KVCR_feature_highlight_2" class="mt-6 text-center">
+              <span id="sfx_KVCR_feature_value_2" class="text-3xl font-bold text-green-600">7</span>
+              <div id="sfx_KVCR_feature_label_2" class="text-gray-600 text-sm">
+                <span id="text-sfx-peggw7ah3">Dias de Teste</span>
+              </div>
+            </div>
+          </div>
+          <div id="sfx_KVCR_feature_card_3" class="bg-white rounded-2xl p-8 shadow-lg hover:shadow-xl transition-all duration-300">
+            <div id="sfx_KVCR_feature_icon_3" class="w-16 h-16 bg-green-100 rounded-full flex items-center justify-center mx-auto mb-6">
+              <i id="sfx_KVCR_checkmark_icon_3" class="fas fa-hand-holding-heart text-green-600 text-2xl"></i>
+            </div>
+            <h3 id="sfx_KVCR_feature_title_3" class="text-xl font-bold text-gray-900 mb-4 text-center">
+              <span id="text-sfx-ojq9eu5dr">Zero Riscos</span>
+            </h3>
+            <p id="sfx_KVCR_feature_desc_3" class="text-gray-700 text-center leading-relaxed">Sua compra é completamente segura. Não há riscos financeiros para você.</p>
+            <div id="sfx_KVCR_feature_highlight_3" class="mt-6 text-center">
+              <span id="sfx_KVCR_feature_value_3" class="text-3xl font-bold text-green-600">0%</span>
+              <div id="sfx_KVCR_feature_label_3" class="text-gray-600 text-sm">
+                <span id="text-sfx-xelg7fndf">Risco para Você</span>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div id="sfx_KVCR_process_section" class="bg-white rounded-2xl p-8 md:p-12 shadow-lg mb-16">
+          <h3 id="sfx_KVCR_process_title" class="text-2xl md:text-3xl font-bold text-gray-900 text-center mb-8">
+            <span id="text-sfx-rfoqv6w8s">Como Funciona a</span>
+            <span id="span-sfx-baol2h3j2" class="text-green-600">Garantia</span>
+          </h3>
+          <div id="sfx_KVCR_process_steps" class="grid grid-cols-1 md:grid-cols-3 gap-8">
+            <div id="sfx_KVCR_step_1" class="text-center">
+              <div id="sfx_KVCR_step_number_1" class="w-12 h-12 bg-green-600 text-white rounded-full flex items-center justify-center mx-auto mb-4 text-xl font-bold">
+                <span id="text-sfx-add8gpg2e">1</span>
+              </div>
+              <h4 id="sfx_KVCR_step_title_1" class="font-bold text-gray-900 mb-2">
+                <span id="text-sfx-fd4l52pjs">Teste o Curso</span>
+              </h4>
+              <p id="sfx_KVCR_step_desc_1" class="text-gray-600 text-sm">Acesse todo o conteúdo e avalie se atende suas expectativas</p>
+            </div>
+            <div id="sfx_KVCR_step_2" class="text-center">
+              <div id="sfx_KVCR_step_number_2" class="w-12 h-12 bg-green-600 text-white rounded-full flex items-center justify-center mx-auto mb-4 text-xl font-bold">
+                <span id="text-sfx-pr9kkfhgk">2</span>
+              </div>
+              <h4 id="sfx_KVCR_step_title_2" class="font-bold text-gray-900 mb-2">
+                <span id="text-sfx-ux3g8324m">Solicite o Reembolso</span>
+              </h4>
+              <p id="sfx_KVCR_step_desc_2" class="text-gray-600 text-sm">Se não ficar satisfeito, envie um e-mail solicitando o cancelamento</p>
+            </div>
+            <div id="sfx_KVCR_step_3" class="text-center">
+              <div id="sfx_KVCR_step_number_3" class="w-12 h-12 bg-green-600 text-white rounded-full flex items-center justify-center mx-auto mb-4 text-xl font-bold">
+                <span id="text-sfx-6p0sbj40t">3</span>
+              </div>
+              <h4 id="sfx_KVCR_step_title_3" class="font-bold text-gray-900 mb-2">
+                <span id="text-sfx-uzj7cid2i">Receba seu Dinheiro</span>
+              </h4>
+              <p id="sfx_KVCR_step_desc_3" class="text-gray-600 text-sm">Devolução de 100% do valor em até 5 dias úteis</p>
+            </div>
+          </div>
+        </div>
+        <div id="sfx_KVCR_bottom_cta" class="text-center bg-gradient-to-r from-green-50 to-yellow-50 rounded-2xl p-8 border border-green-200">
+          <h3 id="sfx_KVCR_cta_title" class="text-2xl md:text-3xl font-bold text-gray-900 mb-4">
+            <span id="text-sfx-xkhp3nouf">Experimente</span>
+            <span id="span-sfx-n4lrpl0qs" class="text-green-600">Sem Riscos</span>
+            <span id="text-sfx-u6bioldhr">por 7 Dias</span>
+          </h3>
+          <p id="sfx_KVCR_cta_description" class="text-lg text-gray-700 mb-8 max-w-3xl mx-auto">Esta é sua oportunidade de transformar sua carreira sem qualquer risco financeiro.
+            Nossa garantia te protege completamente.</p>
+          <div id="sfx_KVCR_confidence_stats" class="flex justify-center items-center space-x-8 mb-8">
+            <div id="sfx_KVCR_stat_1" class="text-center">
+              <div id="sfx_KVCR_stat_number_1" class="text-3xl font-bold text-green-600">
+                <span id="text-sfx-uj929wo43">98%</span>
+              </div>
+              <div id="sfx_KVCR_stat_label_1" class="text-gray-600 text-sm">
+                <span id="text-sfx-eu69r9qv6">Satisfação</span>
+              </div>
+            </div>
+            <div id="sfx_KVCR_separator_1" class="w-px h-12 bg-gray-300"></div>
+            <div id="sfx_KVCR_stat_2" class="text-center">
+              <div id="sfx_KVCR_stat_number_2" class="text-3xl font-bold text-green-600">
+                <span id="text-sfx-9gpwe01iz">500+</span>
+              </div>
+              <div id="sfx_KVCR_stat_label_2" class="text-gray-600 text-sm">
+                <span id="text-sfx-y63thzrnu">Alunos Aprovam</span>
+              </div>
+            </div>
+            <div id="sfx_KVCR_separator_2" class="w-px h-12 bg-gray-300"></div>
+            <div id="sfx_KVCR_stat_3" class="text-center">
+              <div id="sfx_KVCR_stat_number_3" class="text-3xl font-bold text-green-600">
+                <span id="text-sfx-i2slskx3b">7</span>
+              </div>
+              <div id="sfx_KVCR_stat_label_3" class="text-gray-600 text-sm">
+                <span id="text-sfx-25riqy09p">Dias Garantia</span>
+              </div>
+            </div>
+          </div>
+          <button id="sfx_KVCR_cta_button" class="bg-black hover:bg-gray-800 text-white font-bold py-4 px-8 rounded-xl text-lg transition-all duration-300 transform hover:scale-105" type="link" data-type="link">
+            <i id="i-sfx-v15ghr8tv" class="fas fa-shield-check mr-2"></i>
+            <span id="text-sfx-2so6mi56c">GARANTIR MINHA VAGA COM SEGURANÇA TOTAL</span>
+          </button>
+          <div id="sfx_KVCR_security_badges" class="flex justify-center items-center space-x-6 mt-8 text-sm text-gray-600">
+            <div id="sfx_KVCR_badge_1" class="flex items-center">
+              <i id="i-sfx-ogiogrchg" class="fas fa-lock text-green-500 mr-2"></i>
+              <span id="span-sfx-jehjkhdla">Compra Segura</span>
+            </div>
+            <div id="sfx_KVCR_badge_2" class="flex items-center">
+              <i id="i-sfx-4k52iewew" class="fas fa-certificate text-green-500 mr-2"></i>
+              <span id="span-sfx-8ku1lvica">Garantia Legal</span>
+            </div>
+            <div id="sfx_KVCR_badge_3" class="flex items-center">
+              <i id="i-sfx-w4ti2mlzw" class="fas fa-handshake text-green-500 mr-2"></i>
+              <span id="span-sfx-4r6nk886l">Compromisso Total</span>
+            </div>
+          </div>
         </div>
       </div>
-      <div class="card-unidade">
-        <div class="foto"><img src="assets/cat-3126b.webp" alt="Caterpillar 3126-B"></div>
-        <div class="corpo">
-          <div class="marca">CATERPILLAR</div>
-          <h4>Caterpillar 3126-B</h4>
-          <p>Motor clássico, ainda muito presente no mercado — unidade robusta com reparo próprio.</p>
+      
+    </section>
+    
+
+    <section id="sfx_3S0D_cta_final" class="bg-gradient-to-b from-black to-gray-800 py-24 px-4 min-h-screen flex items-center">
+      
+      <div id="sfx_3S0D_particles" class="absolute inset-0">
+        <div id="sfx_3S0D_particle_1" class="absolute" style="animation-delay: 0s"></div>
+        <div id="sfx_3S0D_particle_2" class="absolute" style="animation-delay: 1s"></div>
+        <div id="sfx_3S0D_particle_3" class="absolute" style="animation-delay: 2s"></div>
+        <div id="sfx_3S0D_particle_4" class="absolute" style="animation-delay: 3s"></div>
+        <div id="sfx_3S0D_particle_5" class="absolute" style="animation-delay: 4s"></div>
+        <div id="sfx_3S0D_particle_6" class="absolute" style="animation-delay: 5s"></div>
+        <div id="sfx_3S0D_particle_7" class="absolute" style="animation-delay: 1.5s"></div>
+        <div id="sfx_3S0D_particle_8" class="absolute" style="animation-delay: 2.5s"></div>
+        <div id="sfx_3S0D_particle_9" class="absolute" style="animation-delay: 3.5s"></div>
+      </div>
+      <div id="sfx_3S0D_container" class="max-w-6xl mx-auto relative z-10">
+        <div id="sfx_3S0D_cta_container" class="text-center">
+          <div id="sfx_3S0D_urgency_badge" class="inline-flex items-center px-6 py-3 bg-red-500 text-white rounded-full text-sm font-bold mb-8 transform rotate-3">
+            <i id="i-sfx-dd5pdabce" class="fas fa-clock mr-2"></i>
+            <span id="text-sfx-a3ytj9xlc">ÚLTIMAS VAGAS DISPONÍVEIS</span>
+          </div>
+          <h2 id="sfx_3S0D_main_title" class="text-5xl md:text-6xl lg:text-7xl font-bold text-white mb-8 leading-tight">
+            <span id="text-sfx-nbub1km4j">Agora é</span>
+            <span id="span-sfx-l752dybo1" class="text-yellow-400">com você!</span>
+          </h2>
+          <div id="sfx_3S0D_icon_container" class="mb-8">
+            <div id="sfx_3S0D_success_icon_wrapper" class="w-24 h-24 mx-auto bg-yellow-400 rounded-full flex items-center justify-center">
+              <i id="sfx_3S0D_success_icon" class="fas fa-cog text-black text-4xl"></i>
+            </div>
+          </div>
+          <div id="sfx_3S0D_motivational_text" class="mb-12 space-y-6">
+            <p id="p-sfx-h50f04b2q" class="text-2xl md:text-3xl text-gray-200 leading-relaxed max-w-5xl mx-auto">A decisão que você tomar <span>agora</span> definirá o futuro da sua oficina.</p>
+            <p id="p-sfx-iwk39rgwz" class="text-xl md:text-2xl text-gray-300 leading-relaxed max-w-4xl mx-auto">Você pode continuar fazendo os mesmos serviços básicos, ou pode se transformar em um
+              <span>especialista altamente valorizado</span> no mercado.
+            </p>
+            <div id="sfx_3S0D_transformation_highlight" class="w-32 h-1 mx-auto my-8"></div>
+            <p id="p-sfx-8xjl806aw" class="text-lg md:text-xl text-gray-400 leading-relaxed max-w-3xl mx-auto">Entre para a <span>Comunidade Alemão Diesel</span> e transforme sua oficina
+              em uma referência no mercado de unidades injetoras.</p>
+          </div>
+          <div id="sfx_3S0D_stats_container" class="grid grid-cols-2 md:grid-cols-4 gap-6 mb-12 max-w-4xl mx-auto">
+            <div id="sfx_3S0D_stat_1" class="text-center">
+              <div id="sfx_3S0D_stat_number_1" class="text-3xl md:text-4xl font-bold text-yellow-400 mb-2">
+                <span id="text-sfx-6wt7gpttj">500+</span>
+              </div>
+              <div id="sfx_3S0D_stat_label_1" class="text-gray-400 text-sm">
+                <span id="text-sfx-sswm3vlan">Profissionais Transformados</span>
+              </div>
+            </div>
+            <div id="sfx_3S0D_stat_2" class="text-center">
+              <div id="sfx_3S0D_stat_number_2" class="text-3xl md:text-4xl font-bold text-yellow-400 mb-2">
+                <span id="text-sfx-f215v5tqy">300%</span>
+              </div>
+              <div id="sfx_3S0D_stat_label_2" class="text-gray-400 text-sm">
+                <span id="text-sfx-rkxrlfckh">Aumento Médio</span>
+              </div>
+            </div>
+            <div id="sfx_3S0D_stat_3" class="text-center">
+              <div id="sfx_3S0D_stat_number_3" class="text-3xl md:text-4xl font-bold text-yellow-400 mb-2">
+                <span id="text-sfx-emha5sdyq">98%</span>
+              </div>
+              <div id="sfx_3S0D_stat_label_3" class="text-gray-400 text-sm">
+                <span id="text-sfx-7fmfy020l">Taxa de Sucesso</span>
+              </div>
+            </div>
+            <div id="sfx_3S0D_stat_4" class="text-center">
+              <div id="sfx_3S0D_stat_number_4" class="text-3xl md:text-4xl font-bold text-yellow-400 mb-2">
+                <span id="text-sfx-b54trz6cx">7</span>
+              </div>
+              <div id="sfx_3S0D_stat_label_4" class="text-gray-400 text-sm">
+                <span id="text-sfx-rb6tx63s8">Dias Garantia</span>
+              </div>
+            </div>
+          </div>
+          <div id="sfx_3S0D_cta_section" class="space-y-8">
+            <button id="sfx_3S0D_main_cta_button" class="bg-yellow-400 hover:bg-yellow-500 text-black font-bold py-6 px-12 rounded-2xl text-2xl md:text-3xl transition-all duration-400 inline-flex items-center space-x-4 group" type="link" data-type="link">
+              <i id="i-sfx-sj0sj2w17" class="fas fa-rocket text-3xl group-hover:scale-110 transition-transform duration-300"></i>
+              <span id="span-sfx-xtqttcye6">QUERO TRANSFORMAR MINHA OFICINA</span>
+              <i id="sfx_3S0D_arrow_icon" class="fas fa-arrow-right text-2xl group-hover:translate-x-1 transition-transform duration-300"></i>
+            </button>
+            <div id="sfx_3S0D_security_section" class="flex flex-col md:flex-row items-center justify-center space-y-4 md:space-y-0 md:space-x-8 text-gray-400">
+              <div id="sfx_3S0D_security_1" class="flex items-center">
+                <i id="i-sfx-8uhxco6uu" class="fas fa-shield-alt text-green-400 mr-2"></i>
+                <span id="span-sfx-5zi0qvpuy" class="text-sm">Compra 100% Segura</span>
+              </div>
+              <div id="sfx_3S0D_security_2" class="flex items-center">
+                <i id="i-sfx-zc8bt2uti" class="fas fa-clock text-blue-400 mr-2"></i>
+                <span id="span-sfx-hlwxlzmp9" class="text-sm">Acesso Imediato</span>
+              </div>
+              <div id="sfx_3S0D_security_3" class="flex items-center">
+                <i id="i-sfx-ap1y6bxz0" class="fas fa-certificate text-yellow-400 mr-2"></i>
+                <span id="span-sfx-flp4mtfmh" class="text-sm">Garantia de 7 Dias</span>
+              </div>
+              <div id="sfx_3S0D_security_4" class="flex items-center">
+                <i id="i-sfx-556fheg8w" class="fas fa-infinity text-purple-400 mr-2"></i>
+                <span id="span-sfx-slf4xovq6" class="text-sm">Acesso Vitalício</span>
+              </div>
+            </div>
+            <div id="sfx_3S0D_final_message" class="bg-gray-800 bg-opacity-50 rounded-2xl p-8 max-w-4xl mx-auto border border-gray-700">
+              <p id="p-sfx-k1x8fnx2h" class="text-lg text-gray-300 leading-relaxed mb-4">
+                <span>Te espero nas aulas</span> para revelar todos os segredos e
+                ajudar você a alcançar um novo nível de sucesso!
+              </p>
+              <p id="p-sfx-zqymfzxeo" class="text-base text-gray-400">@Haja Create - Direitos Reservados</p>
+            </div>
+          </div>
         </div>
       </div>
-    </div>
-    <div class="resumo-linha">
-      <h3>Domine a linha CAT completa</h3>
-      <p>Torne-se especialista em unidades injetoras Caterpillar e atenda um mercado industrial de alto valor.</p>
-      <div class="resumo-stats">
-        <div class="stat"><div class="num">19+</div><div class="label">Horas de conteúdo</div></div>
-        <div class="stat"><div class="num">3</div><div class="label">Motores CAT</div></div>
-        <div class="stat"><div class="num">100%</div><div class="label">Aulas práticas</div></div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- PREÇOS -->
-<section class="section-border-top" id="precos">
-  <div class="container">
-    <h2 class="section-title">Escolha seu plano</h2>
-    <p class="lead narrow">Invista no seu futuro profissional com as técnicas de reparação de unidades injetoras.</p>
-
-    <div class="precos-grid">
-      <div class="card-preco">
-        <div class="tag-plano">LINHA RODOVIÁRIA</div>
-        <h3>Curso Linha Rodoviária</h3>
-        <div class="preco-antigo">R$ 3.987</div>
-        <div class="preco-valor"><small>R$</small> 1.997</div>
-        <div class="preco-parcela">ou 12x de R$ 218,88</div>
-        <div class="preco-desc">Domine as 6 principais unidades do mercado rodoviário brasileiro.</div>
-        <ul class="lista-plano">
-          <li><span class="check">✓</span> 6 unidades rodoviárias (Volvo, Mercedes, Scania, Iveco)</li>
-          <li><span class="check">✓</span> 20+ horas de aulas práticas</li>
-          <li><span class="check">✓</span> Certificado</li>
-          <li><span class="check">✓</span> Material didático completo</li>
-          <li><span class="check">✓</span> Acesso vitalício</li>
-          <li><span class="check">✓</span> Garantia de 7 dias</li>
-        </ul>
-        <a href="https://pay.hotmart.com/Y92127308D?off=0a5ictkg&checkoutMode=10" class="btn btn-lg" target="_blank" rel="noopener">
-          Garantir acesso
-          <span class="circle"><svg viewBox="0 0 24 24" fill="none" stroke="#0B0C0E" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
-        </a>
-      </div>
-
-      <div class="card-preco destaque">
-        <div class="badge-popular">MAIS POPULAR</div>
-        <div class="tag-plano">COMBO COMPLETO</div>
-        <h3>Linha Rodoviária + CAT</h3>
-        <div class="preco-antigo">R$ 9.987</div>
-        <div class="preco-valor"><small>R$</small> 4.487</div>
-        <div class="preco-parcela">ou 12x de R$ 491,79 · economia de R$ 497,00</div>
-        <div class="preco-desc">Acesso completo a todas as unidades rodoviárias e industriais CAT.</div>
-        <ul class="lista-plano">
-          <li><span class="check">✓</span> Tudo da Linha Rodoviária (6 unidades)</li>
-          <li><span class="check">✓</span> Tudo da Linha CAT (3 motores)</li>
-          <li><span class="check">✓</span> 40+ horas de conteúdo prático</li>
-          <li><span class="check">✓</span> 2 certificados</li>
-          <li><span class="check">✓</span> Material didático completo</li>
-          <li><span class="check">✓</span> Grupo VIP de alunos</li>
-          <li><span class="check">✓</span> Acesso vitalício a tudo</li>
-        </ul>
-        <a href="https://pay.hotmart.com/N102139419H?off=npz4xz8x&checkoutMode=10" class="btn btn-lg" target="_blank" rel="noopener">
-          Quero o combo completo
-          <span class="circle"><svg viewBox="0 0 24 24" fill="none" stroke="#0B0C0E" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
-        </a>
-      </div>
-
-      <div class="card-preco">
-        <div class="tag-plano">LINHA CAT</div>
-        <h3>Curso Linha CAT</h3>
-        <div class="preco-antigo">R$ 5.987</div>
-        <div class="preco-valor"><small>R$</small> 2.987</div>
-        <div class="preco-parcela">ou 12x de R$ 327,39</div>
-        <div class="preco-desc">Especialização em motores Caterpillar industriais de alto valor.</div>
-        <ul class="lista-plano">
-          <li><span class="check">✓</span> 3 motores CAT (C7/C9, C15/C18, 3126-B)</li>
-          <li><span class="check">✓</span> 19+ horas de aulas práticas</li>
-          <li><span class="check">✓</span> Certificado</li>
-          <li><span class="check">✓</span> Material didático completo</li>
-          <li><span class="check">✓</span> Acesso vitalício</li>
-          <li><span class="check">✓</span> Garantia de 7 dias</li>
-        </ul>
-        <a href="https://pay.hotmart.com/I100845717V?off=2ol9vk59&checkoutMode=10" class="btn btn-lg" target="_blank" rel="noopener">
-          Especializar em CAT
-          <span class="circle"><svg viewBox="0 0 24 24" fill="none" stroke="#0B0C0E" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
-        </a>
-      </div>
-    </div>
-
-    <div class="pagamento-info">
-      Condições especiais de pagamento
-      <div class="pagamento-metodos">
-        <div>Cartão em até 12x</div>
-        <div>PIX</div>
-        <div>Boleto</div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- WHATSAPP BANNER -->
-<section class="section-border-top whatsapp-banner">
-  <div class="container narrow">
-    <h2 class="section-title">Ainda tem dúvidas?</h2>
-    <p class="lead">Fale com a gente no WhatsApp pra tirar dúvidas sobre o curso e escolher o melhor plano.</p>
-    <a href="https://wa.me/554198253542" class="btn btn-lg btn-whatsapp" target="_blank" rel="noopener">
-      Tirar dúvidas no WhatsApp
-      <span class="circle">
-        <svg viewBox="0 0 24 24" fill="none" stroke="#18A84E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
-      </span>
-    </a>
-  </div>
-</section>
-
-<!-- GARANTIA -->
-<section class="section-border-top garantia-box">
-  <div class="container narrow">
-    <div class="selo">7</div>
-    <h2 class="section-title">Garantia de 7 dias</h2>
-    <p class="lead">Se por qualquer motivo o curso não atender às suas expectativas, devolvemos 100% do valor pago, sem burocracia.</p>
-    <div class="garantia-passos">
-      <div class="passo">
-        <div class="num">01</div>
-        <h4>Teste o curso</h4>
-        <p>Acesse todo o conteúdo e avalie se atende suas expectativas.</p>
-      </div>
-      <div class="passo">
-        <div class="num">02</div>
-        <h4>Solicite o reembolso</h4>
-        <p>Se não ficar satisfeito, envie um e-mail pedindo o cancelamento.</p>
-      </div>
-      <div class="passo">
-        <div class="num">03</div>
-        <h4>Receba seu dinheiro</h4>
-        <p>Devolução de 100% do valor em até 5 dias úteis.</p>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- CTA FINAL -->
-<section class="section-border-top cta-final">
-  <div class="container narrow">
-    <h2 class="section-title">Agora é com você</h2>
-    <p class="lead">Entre para a Comunidade Alemão Diesel e transforme sua oficina em referência em unidades injetoras.</p>
-    <a href="#precos" class="btn btn-lg">
-      Quero transformar minha oficina
-      <span class="circle"><svg viewBox="0 0 24 24" fill="none" stroke="#0B0C0E" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
-    </a>
-  </div>
-</section>
-
-<footer>
-  <div class="container">
-    <p>Curso de Reparação de Unidades Injetoras — Alemão Diesel</p>
-    <p>Acesso vitalício · certificado · garantia de 7 dias</p>
-  </div>
-</footer>
-
+      
+    </section>
 </body>
 </html>
