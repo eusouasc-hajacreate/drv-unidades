@@ -1,4 +1,4 @@
-name: Deploy pra Hostinger
+name: Deploy para Hostinger
 
 on:
   push:
