@@ -5,159 +5,70 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Pagamento em Processamento — Curso de Reparação de Unidades Injetoras</title>
 <meta name="robots" content="noindex, nofollow">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
-<style>
-  :root {
-    --preto-base: #0B0C0E;
-    --grafite: #121417;
-    --borda-sutil: #24262A;
-    --prata: #A8BAC2;
-    --cinza-aco: #5A6167;
-    --cta-fill: #E2E6E8;
-    --branco-titulo: #F2F3F4;
-    --cinza-medio: #7A8287;
-    --cinza-legenda: #707576;
-    --verde-wpp: #18A84E;
-    --amarelo: #D4A017;
-  }
-  * { margin: 0; padding: 0; box-sizing: border-box; }
-  body {
-    background: var(--preto-base);
-    color: var(--branco-titulo);
-    font-family: 'Inter', sans-serif;
-    line-height: 1.6;
-    -webkit-font-smoothing: antialiased;
-    min-height: 100vh;
-    display: flex;
-    flex-direction: column;
-  }
-  h1 {
-    font-family: 'Anton', sans-serif;
-    font-weight: 400;
-    letter-spacing: 0.01em;
-    line-height: 1.05;
-    text-transform: uppercase;
-  }
-  .container { max-width: 640px; margin: 0 auto; padding: 0 24px; width: 100%; }
-  a { color: inherit; text-decoration: none; }
-  main { flex: 1; display: flex; align-items: center; }
-  .card-wrap { padding: 64px 0; text-align: center; width: 100%; }
-  .logo-mark { height: 56px; width: auto; margin-bottom: 36px; }
-  .selo {
-    display: inline-flex;
-    align-items: center;
-    gap: 8px;
-    background: var(--grafite);
-    border: 1px solid var(--borda-sutil);
-    border-radius: 999px;
-    padding: 8px 18px;
-    font-size: 13px;
-    color: var(--amarelo);
-    margin-bottom: 28px;
-  }
-  h1 { font-size: clamp(30px, 6vw, 44px); margin-bottom: 18px; }
-  p.sub { font-size: 17px; color: var(--cinza-medio); margin-bottom: 40px; max-width: 480px; margin-left: auto; margin-right: auto; }
 
-  .info-box {
-    background: var(--grafite);
-    border: 1px solid var(--borda-sutil);
-    border-radius: 16px;
-    padding: 8px 28px;
-    text-align: left;
-    margin-bottom: 36px;
-  }
-  .info-item {
-    display: flex;
-    gap: 16px;
-    align-items: flex-start;
-    padding: 20px 0;
-    border-bottom: 1px solid var(--borda-sutil);
-  }
-  .info-item:last-child { border-bottom: none; }
-  .info-item .icone { font-size: 20px; flex-shrink: 0; width: 24px; }
-  .info-item h3 { font-size: 15px; font-weight: 600; color: var(--branco-titulo); margin-bottom: 4px; }
-  .info-item p { font-size: 14px; color: var(--cinza-legenda); }
+<!-- Google Tag Manager (mesmo container dos outros sites da Alemão Diesel) -->
+<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+})(window,document,'script','dataLayer','GTM-M3MS4VK');</script>
+<!-- End Google Tag Manager -->
 
-  .btn {
-    display: inline-flex;
-    align-items: center;
-    gap: 10px;
-    padding: 6px 6px 6px 30px;
-    background: var(--grafite);
-    border: 1px solid var(--borda-sutil);
-    border-radius: 999px;
-    font-family: 'Inter', sans-serif;
-    font-weight: 600;
-    font-size: 16px;
-    color: var(--branco-titulo);
-  }
-  .btn .circle {
-    width: 44px;
-    height: 44px;
-    border-radius: 50%;
-    background: var(--cta-fill);
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    flex-shrink: 0;
-  }
-  .btn .circle svg { width: 18px; height: 18px; }
-
-  footer { padding: 32px 0; text-align: center; border-top: 1px solid var(--borda-sutil); }
-  footer p { font-size: 13px; color: var(--cinza-legenda); margin-bottom: 8px; }
-  footer a.suporte { color: var(--prata); font-weight: 600; }
-</style>
+<script src="https://cdn.tailwindcss.com"></script>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
 </head>
-<body>
+<body class="bg-black">
+<!-- Google Tag Manager (noscript) -->
+<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-M3MS4VK" height="0" width="0" style="display:none;visibility:hidden" aria-hidden="true"></iframe></noscript>
+<!-- End Google Tag Manager (noscript) -->
 
-<main>
-  <div class="container">
-    <div class="card-wrap">
-      <img src="../assets/logo-emblema.webp" alt="Alemão Diesel" class="logo-mark">
-      <div class="selo">● Pagamento em processamento</div>
-      <h1>Falta só a confirmação<br>do seu pagamento</h1>
-      <p class="sub">Recebemos seu pedido do Curso de Reparação de Unidades Injetoras. Assim que o pagamento for confirmado, você recebe automaticamente o acesso por e-mail.</p>
+<section class="bg-gradient-to-b from-gray-900 to-black min-h-screen flex items-center px-4 py-16">
+  <div class="max-w-xl mx-auto text-center">
+    <div class="inline-flex items-center px-6 py-3 bg-yellow-400 text-black rounded-full text-sm font-bold mb-8">
+      <i class="fas fa-credit-card mr-2"></i>
+      <span>PAGAMENTO EM PROCESSAMENTO</span>
+    </div>
 
-      <div class="info-box">
-        <div class="info-item">
-          <span class="icone">💳</span>
-          <div>
-            <h3>Pagou com PIX?</h3>
-            <p>A confirmação costuma ser em poucos minutos.</p>
-          </div>
-        </div>
-        <div class="info-item">
-          <span class="icone">📄</span>
-          <div>
-            <h3>Pagou com boleto?</h3>
-            <p>A compensação pode levar até 3 dias úteis.</p>
-          </div>
-        </div>
-        <div class="info-item">
-          <span class="icone">📧</span>
-          <div>
-            <h3>Fique de olho no e-mail</h3>
-            <p>É por lá que a Hotmart envia a confirmação e o acesso — olha também a caixa de spam.</p>
-          </div>
+    <h1 class="text-3xl md:text-5xl font-bold text-white mb-6 leading-tight">
+      Falta só a <span class="text-yellow-400">confirmação do seu pagamento</span>
+    </h1>
+    <p class="text-lg md:text-xl text-gray-300 mb-10 max-w-lg mx-auto leading-relaxed">
+      Recebemos seu pedido do Curso de Reparação de Unidades Injetoras. Assim que o pagamento for confirmado, você recebe automaticamente o acesso por e-mail.
+    </p>
+
+    <div class="bg-gray-800 border border-gray-700 rounded-2xl p-6 md:p-8 text-left mb-10 space-y-6">
+      <div class="flex items-start space-x-4">
+        <i class="fas fa-bolt text-yellow-400 text-xl w-8 text-center flex-shrink-0"></i>
+        <div>
+          <h3 class="text-white font-semibold mb-1">Pagou com PIX?</h3>
+          <p class="text-gray-400 text-sm">A confirmação costuma ser em poucos minutos.</p>
         </div>
       </div>
-
-      <a href="https://wa.me/5541998253542?text=Ol%C3%A1!%20Fiz%20um%20pedido%20do%20Curso%20de%20Repara%C3%A7%C3%A3o%20de%20Unidades%20Injetoras%20e%20estou%20com%20d%C3%BAvida%20sobre%20o%20pagamento." class="btn" target="_blank" rel="noopener">
-        Falar com o suporte
-        <span class="circle">
-          <svg viewBox="0 0 24 24" fill="none" stroke="#0B0C0E" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
-        </span>
-      </a>
+      <div class="flex items-start space-x-4">
+        <i class="fas fa-file-invoice text-yellow-400 text-xl w-8 text-center flex-shrink-0"></i>
+        <div>
+          <h3 class="text-white font-semibold mb-1">Pagou com boleto?</h3>
+          <p class="text-gray-400 text-sm">A compensação pode levar até 3 dias úteis.</p>
+        </div>
+      </div>
+      <div class="flex items-start space-x-4">
+        <i class="fas fa-envelope text-yellow-400 text-xl w-8 text-center flex-shrink-0"></i>
+        <div>
+          <h3 class="text-white font-semibold mb-1">Fique de olho no e-mail</h3>
+          <p class="text-gray-400 text-sm">É por lá que a Hotmart envia a confirmação e o acesso — olha também a caixa de spam.</p>
+        </div>
+      </div>
     </div>
-  </div>
-</main>
 
-<footer>
-  <p>Alguma urgência ou pagamento já feito há mais de 3 dias?</p>
-  <p><a class="suporte" href="https://wa.me/5541998253542" target="_blank" rel="noopener">Chama a gente no WhatsApp</a></p>
-</footer>
+    <a href="https://wa.me/5541998253542?text=Ol%C3%A1!%20Fiz%20um%20pedido%20do%20Curso%20de%20Repara%C3%A7%C3%A3o%20de%20Unidades%20Injetoras%20e%20estou%20com%20d%C3%BAvida%20sobre%20o%20pagamento." target="_blank" rel="noopener"
+      class="inline-flex items-center bg-green-500 text-white font-bold py-4 px-8 rounded-xl text-lg hover:bg-green-600 transition-all duration-300">
+      <i class="fab fa-whatsapp text-2xl mr-3"></i>
+      Falar com o suporte
+    </a>
+
+    <p class="text-gray-500 text-sm mt-10">Alguma urgência ou pagamento já feito há mais de 3 dias? Chama a gente no WhatsApp acima.</p>
+  </div>
+</section>
 
 </body>
 </html>
